@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" font-family="Georgia, 'Times New Roman', serif" role="img" aria-labelledby="t d">
+  <title id="t">Culinary Compass architecture</title>
+  <desc id="d">Raw recipe cards are cleaned in Python into recipes.json. The same file feeds the Python recommender with its tests and evaluation, and is inlined by the build script into the web app (an offline file and the website folder), whose JavaScript recommender is a port checked by a parity test. On the website, photo scan goes through a serverless function that holds the Gemini key.</desc>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#51271D"/></marker>
+  </defs>
+  <rect width="960" height="520" fill="#F6EFEB"/>
+  <text x="24" y="40" font-size="24" fill="#CB2127">Culinary Compass · architecture</text>
+
+  <!-- column labels -->
+  <g font-family="'Trebuchet MS', sans-serif" font-size="12" fill="#A65300" font-weight="bold" letter-spacing="1">
+    <text x="24" y="78">DATA</text><text x="330" y="78">PYTHON</text><text x="660" y="78">BROWSER AND WEBSITE</text>
+  </g>
+
+  <g font-family="'Trebuchet MS', sans-serif" font-size="13" fill="#51271D">
+    <!-- raw -->
+    <rect x="24" y="92" width="260" height="118" rx="12" fill="#FFFAF6" stroke="#51271D" stroke-width="1.5"/>
+    <text x="40" y="118" font-weight="bold" font-size="15">data/raw/</text>
+    <text x="40" y="142">11 hand-written recipe card files</text>
+    <text x="40" y="162">ingredient_table.csv (224 items,</text>
+    <text x="40" y="180">  synonyms, diet flags, nutrition)</text>
+    <text x="40" y="200">substitutions.csv (130 swaps)</text>
+
+    <!-- clean -->
+    <rect x="330" y="92" width="280" height="118" rx="12" fill="#FFFAF6" stroke="#51271D" stroke-width="1.5"/>
+    <text x="346" y="118" font-weight="bold" font-size="15">clean_data.py</text>
+    <text x="346" y="142">regex quantities and units, synonyms,</text>
+    <text x="346" y="162">time to minutes, diets from ingredients,</text>
+    <text x="346" y="182">occasions, method, timers, nutrition</text>
+    <text x="346" y="202" fill="#7A5A50">notebooks 01 cleaning · 02 EDA</text>
+
+    <!-- recipes.json -->
+    <rect x="24" y="262" width="260" height="84" rx="12" fill="#FEE0C4" stroke="#51271D" stroke-width="2"/>
+    <text x="40" y="290" font-weight="bold" font-size="15">data/recipes.json</text>
+    <text x="40" y="312">529 recipes + ingredient table + swaps</text>
+    <text x="40" y="332" fill="#7A5A50">one file feeds Python and JS</text>
+
+    <!-- recommender.py -->
+    <rect x="330" y="248" width="280" height="112" rx="12" fill="#FFFAF6" stroke="#51271D" stroke-width="1.5"/>
+    <text x="346" y="274" font-weight="bold" font-size="15">recommender.py</text>
+    <text x="346" y="298">normalise (typos, synonyms) → filters</text>
+    <text x="346" y="318">TF-IDF cosine + coverage + occasion</text>
+    <text x="346" y="338">→ MMR re-rank → top 5 (or relax)</text>
+
+    <!-- eval/tests -->
+    <rect x="330" y="404" width="280" height="96" rx="12" fill="#FFFAF6" stroke="#51271D" stroke-width="1.5"/>
+    <text x="346" y="430" font-weight="bold" font-size="15">tests and evaluation</text>
+    <text x="346" y="452">pytest (10) · evaluate.py: P@5,</text>
+    <text x="346" y="472">coverage@5, diet violations, ablation</text>
+    <text x="346" y="492" fill="#7A5A50">notebook 03 evaluation</text>
+
+    <!-- build -->
+    <rect x="660" y="92" width="276" height="84" rx="12" fill="#FFFAF6" stroke="#51271D" stroke-width="1.5"/>
+    <text x="676" y="118" font-weight="bold" font-size="15">app/build.py</text>
+    <text x="676" y="140">inlines CSS, JS, fonts (base64),</text>
+    <text x="676" y="160">SVG sprite, recipes.json → both apps</text>
+
+    <!-- index.html -->
+    <rect x="660" y="216" width="276" height="200" rx="12" fill="#FFFAF6" stroke="#CB2127" stroke-width="2.5"/>
+    <text x="676" y="244" font-weight="bold" font-size="15" fill="#CB2127">app/index.html · site/</text>
+    <text x="676" y="268">recommender.js (port of .py)</text>
+    <text x="676" y="290">Find · Results · Recipe · Cook mode</text>
+    <text x="676" y="312">Cookbook · Shopping list · Settings</text>
+    <text x="676" y="334">smart suggestions (on device)</text>
+    <text x="676" y="356">localStorage: pantry, cookbook,</text>
+    <text x="676" y="376">  shopping list, settings</text>
+    <text x="676" y="400" fill="#7A5A50">double-click file or installable site</text>
+
+    <!-- gemini -->
+    <rect x="660" y="446" width="276" height="54" rx="12" fill="#F6EFEB" stroke="#7A5A50" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text x="676" y="470" font-weight="bold">/api/ai function → Google Gemini</text>
+    <text x="676" y="490" fill="#7A5A50">photo scan · key kept on the server</text>
+  </g>
+
+  <g stroke="#51271D" stroke-width="1.8" fill="none">
+    <path d="M284 151 H326" marker-end="url(#a)"/>
+    <path d="M400 210 V222 H120 V258" marker-end="url(#a)"/>
+    <path d="M284 304 H326" marker-end="url(#a)"/>
+    <path d="M470 360 V400" marker-end="url(#a)"/>
+    <path d="M270 262 V234 H640 V134 H656" marker-end="url(#a)"/>
+    <path d="M798 176 V212" marker-end="url(#a)"/>
+    <path d="M798 416 V442" marker-end="url(#a)"/>
+    <path d="M610 304 H656" stroke="#CB2127" stroke-dasharray="6 4" marker-start="url(#a)" marker-end="url(#a)"/>
+  </g>
+  <text x="614" y="296" font-family="'Trebuchet MS', sans-serif" font-size="11" fill="#CB2127" font-weight="bold">parity</text>
+</svg>
