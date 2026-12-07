@@ -1,0 +1,11 @@
+# Culinary Compass, Python side (Python 3.10+)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+scikit-learn>=1.3      # used only to verify the hand-written TF-IDF in the tests
+pytest>=7.4
+playwright>=1.40       # browser tests; run "python -m playwright install chromium" once
+notebook>=7.0          # to open the notebooks
+ipykernel>=6.25
+nbclient>=0.9          # to re-run the notebooks headlessly
