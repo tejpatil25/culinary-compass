@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light"{{HTML_ATTRS}}>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Tell Culinary Compass what's in your fridge, or snap a photo, and get five recipes you can cook tonight with what's missing listed for you.">
+<meta name="theme-color" content="#F6EFEB">
+<meta name="cc-data-sha256" content="{{DATA_SHA}}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Culinary Compass">
+<meta property="og:description" content="What's in your fridge tonight? Five recipes from the ingredients you already have.">
+<link rel="icon" type="image/svg+xml" href="{{FAVICON}}">
+{{HEAD_EXTRA}}
+<title>Culinary Compass</title>
+<style>
+{{FONTS}}
+{{CSS}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="pencil" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+{{SPRITE}}
+  </defs>
+</svg>
+
+<div class="decor" aria-hidden="true">
+  <svg class="blob b1" viewBox="0 0 200 200"><path d="M42 18C78-6 150 6 176 46c26 40 10 92-30 120s-98 30-128-6S6 42 42 18z"/></svg>
+  <svg class="blob b2" viewBox="0 0 200 200"><path d="M60 12c44-16 104 6 126 52s4 104-40 124S38 196 16 152 16 28 60 12z"/></svg>
+  <svg class="blob b3" viewBox="0 0 200 200"><path d="M30 60C40 20 110 0 150 30s50 90 10 120S50 170 30 130 20 100 30 60z"/></svg>
+  <svg class="ill pan" viewBox="0 0 230 160"><use href="#ill-pan-egg"/></svg>
+  <svg class="ill knives" viewBox="0 0 210 230"><use href="#ill-knives"/></svg>
+  <svg class="ill pin" viewBox="0 0 250 80"><use href="#ill-rolling-pin"/></svg>
+  <svg class="ill olive" viewBox="0 0 170 210"><use href="#ill-olive-sprig"/></svg>
+  <svg class="ill spoon" viewBox="0 0 170 240"><use href="#ill-spoon-spatula"/></svg>
+  <svg class="ill chilli" viewBox="0 0 210 120"><use href="#ill-chillies"/></svg>
+</div>
+
+<div id="intro" class="intro" hidden>
+  <div class="big-word" aria-hidden="true"><span class="w1">Culinary</span><span class="w2">Compass</span></div>
+  <p class="tagline">Transforming your cooking experience</p>
+  <svg class="compass" viewBox="0 0 100 100" aria-hidden="true">
+    <circle cx="50" cy="50" r="44" fill="var(--surface)" stroke="var(--brown)" stroke-width="3"/>
+    <circle cx="50" cy="50" r="36" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="2 5"/>
+    <path d="M50 9v8M50 83v8M9 50h8M83 50h8" stroke="var(--brown)" stroke-width="3" stroke-linecap="round"/>
+    <g class="needle"><path d="M50 16 L58 50 L42 50 Z" fill="#CB2127" stroke="#51271D" stroke-width="2" stroke-linejoin="round"/><path d="M50 84 L58 50 L42 50 Z" fill="#F8A41C" stroke="#51271D" stroke-width="2" stroke-linejoin="round"/></g>
+    <circle cx="50" cy="50" r="5" fill="#51271D"/>
+  </svg>
+  <button type="button" class="btn ghost skip">Skip intro</button>
+</div>
+
+<div class="shell">
+  <header class="top">
+    <a class="brand" href="#/find" aria-label="Culinary Compass home">
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="44" fill="var(--surface)" stroke="var(--brown)" stroke-width="4"/>
+        <path d="M50 14 L59 50 L41 50 Z" fill="#CB2127" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M50 86 L59 50 L41 50 Z" fill="#F8A41C" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+        <circle cx="50" cy="50" r="5.5" fill="#51271D"/>
+      </svg>
+      <span class="wordmark"><span class="w1">Culinary</span> <span class="w2">Compass</span></span>
+    </a>
+    <nav class="main" aria-label="Main"><ul></ul></nav>
+  </header>
+  <main id="main" tabindex="-1"></main>
+  <footer class="foot">Works offline · {{RECIPE_COUNT}} recipes · Your data stays in this browser</footer>
+</div>
+<div id="live" class="sr-only" aria-live="polite"></div>
+<noscript><p style="padding:20px;font-family:sans-serif">Culinary Compass needs JavaScript turned on.</p></noscript>
+
+<script type="application/json" id="cc-data">{{DATA}}</script>
+<script>
+{{JS}}
+</script>
+</body>
+</html>
