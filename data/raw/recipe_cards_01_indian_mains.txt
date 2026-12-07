@@ -1,0 +1,227 @@
+# Culinary Compass recipe cards, part 1: Indian mains
+# Format: # Name | cuisine | course | diet | time | level | serves | tags
+# then one line of ingredients separated by ";" and one line of steps separated by ">"
+
+# Paneer Bhurji with Capsicum | Indian | Main Course | veg | 20 mins | easy | 2 | quick weekday, healthy
+200 g paneer, crumbled; 1 medium capsicum, finely chopped; 1 small onion, chopped; 1 tomato, chopped; 1 green chilli, slit; 1/4 tsp haldi; 1 tbsp oil; salt to taste; 2 tbsp coriander leaves, chopped
+> Heat oil in a pan and saute the onion and green chilli for 2 minutes. > Add capsicum and tomato and cook for 4 minutes until the tomato softens. > Stir in turmeric and salt. > Add the crumbled paneer and toss for 2 minutes so it warms through without turning rubbery. > Finish with coriander and serve with rotis or toast.
+
+# Paneer Capsicum Tawa Fry | indian | main | Veg | 20 min | Easy | 2 | quick weekday
+200g paneer, cubed; 1 large capsicum, cut into squares; 3 tbsp thick curd; 1 tsp kashmiri chilli powder; 1/2 tsp garam masala; 1 tsp lemon juice; 1 tbsp oil; salt to taste
+> Whisk curd, chilli powder, garam masala, lemon juice and salt in a bowl. > Toss paneer and capsicum in the mixture and rest for 10 minutes. > Heat oil on a tawa over medium-high heat. > Sear the paneer and capsicum for 5 minutes, turning once, until charred at the edges. > Serve hot with lemon wedges.
+
+# Quick Palak Paneer | Indian | Main Course | vegetarian | 25 mins | medium | 3 | quick weekday, healthy
+1 bunch spinach; 200 g paneer, cubed; 1 onion, chopped; 1 tomato, chopped; 1 tsp ginger garlic paste; 1 green chilli; 1/2 tsp cumin seeds; 1/2 tsp garam masala; 2 tbsp curd, whisked; 1 tbsp oil; salt to taste
+> Blanch spinach in boiling water for 2 minutes, then blend with the green chilli into a smooth puree. > Heat oil, crackle cumin and saute onion until golden, about 5 minutes. > Add ginger garlic paste and tomato and cook until soft. > Pour in the spinach puree, salt and garam masala and simmer for 5 minutes. > Take the pan off the heat, stir in curd, add paneer and simmer gently for 2 minutes.
+
+# Paneer Stuffed Bell Peppers | indian | Main Course | veg | 35 mins | Easy | 2 | healthy, party
+2 large capsicum; 150 g paneer, crumbled; 1/2 cup curd; 1 small onion, finely chopped; 1 tsp garam masala; 1/2 tsp chilli powder; 2 tbsp coriander, chopped; 1 tbsp oil; salt to taste
+> Slice the tops off the capsicums and scoop out the seeds. > Mix paneer, 2 tablespoons of curd, onion, garam masala, chilli powder, coriander and salt. > Stuff the capsicums firmly and brush the outside with oil. > Cook covered in a heavy pan on low heat for 20 minutes, turning every few minutes, until the peppers are soft. > Whisk the remaining curd with a pinch of salt and spoon it over before serving.
+
+# Kadai Paneer | Indian | Main Course | VEG | 35 minutes | medium | 3 | party
+250 g paneer, cubed; 1 large capsicum, diced; 2 onions, 1 chopped and 1 diced; 2 tomatoes, pureed; 1 tsp ginger garlic paste; 1 tbsp coriander seeds; 2 dried red chillies; 1/2 tsp garam masala; 1 tsp kasuri methi; 2 tbsp oil; salt to taste
+> Dry roast the coriander seeds and red chillies, then crush them coarsely. > Heat oil and cook the chopped onion until golden. > Add ginger garlic paste, tomato puree and the crushed spice and cook for 8 minutes until the oil separates. > Add the diced onion and capsicum and cook for 3 minutes so they stay crunchy. > Fold in paneer, garam masala, kasuri methi and salt and simmer for 3 minutes.
+
+# Paneer Butter Masala | indian | Main Course | veg | 40 mins | medium | 4 | party, festive
+250 g paneer, cubed; 4 tomatoes, chopped; 1 onion, chopped; 12 cashews; 1 tsp ginger garlic paste; 2 tbsp butter; 3 tbsp fresh cream; 1 tsp kashmiri chilli powder; 1/2 tsp garam masala; 1 tsp kasuri methi; 1 tsp sugar; salt to taste
+> Simmer tomatoes, onion and cashews in half a cup of water for 10 minutes, then blend smooth. > Melt butter, add ginger garlic paste and cook for a minute. > Pour in the puree with chilli powder, salt and sugar and simmer for 10 minutes. > Stir in cream, garam masala and crushed kasuri methi. > Add paneer and simmer for 3 minutes. Serve with naan or jeera rice.
+
+# Matar Paneer | Indian | main | veg | 35 mins | easy | 4 | quick weekday
+200 g paneer, cubed; 1 cup green peas; 2 tomatoes, pureed; 1 onion, chopped; 1 tsp ginger garlic paste; 1/2 tsp turmeric; 1 tsp coriander powder; 1 tsp red chilli powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Heat oil and saute onion until light brown. > Add ginger garlic paste, then the tomato puree and powdered spices. > Cook for 8 minutes until the masala thickens. > Add peas and one cup of water and simmer for 8 minutes. > Add paneer and garam masala and simmer 2 minutes more.
+
+# Shahi Paneer | Indian | Main Course | veg | 45 mins | medium | 4 | festive, party
+250 g paneer; 2 onions, sliced; 15 cashews; 1/2 cup curd; 3 tbsp cream; 1/2 tsp cardamom powder; pinch of saffron; 2 tbsp ghee; 1 tsp ginger paste; 1/2 tsp white pepper powder; salt to taste
+> Boil onions and cashews in water for 10 minutes, cool and blend to a smooth white paste. > Heat ghee and cook ginger paste for a minute. > Add the onion cashew paste and cook on low heat for 8 minutes without browning. > Stir in whisked curd, salt and pepper and cook for 5 minutes. > Add cream, cardamom, saffron soaked in milk and the paneer, and simmer for 3 minutes.
+
+# Dal Tadka | Indian | main course | Vegan | 35 mins | easy | 4 | quick weekday, healthy
+1 cup toor dal; 1 onion, chopped; 1 tomato, chopped; 2 cloves garlic, chopped; 1 tsp cumin seeds; 2 dried red chillies; 1/2 tsp turmeric; pinch of hing; 2 tbsp oil; salt to taste; 2 tbsp coriander
+> Pressure cook rinsed dal with turmeric, salt and 3 cups of water for 4 whistles. > Heat oil and crackle cumin, red chillies, garlic and hing. > Add onion and cook until golden, then tomato until soft. > Pour the cooked dal into the pan and simmer for 5 minutes. > Garnish with coriander and serve with rice.
+
+# Dal Makhani | Indian | Main Course | veg | 1 hr 30 min | hard | 6 | festive, party
+1 cup whole urad dal; 1/4 cup rajma, soaked overnight; 3 tomatoes, pureed; 1 onion, chopped; 1 tbsp ginger garlic paste; 3 tbsp butter; 1/4 cup cream; 1 tsp red chilli powder; 1/2 tsp garam masala; salt to taste
+> Soak urad dal and rajma overnight, then pressure cook with salt for 8 whistles until very soft. > Melt butter and cook onion until golden. > Add ginger garlic paste, tomato puree and chilli powder and cook for 10 minutes. > Add the cooked dal with its water and simmer on the lowest heat for 40 minutes, stirring often. > Mash some dal against the pan to thicken. > Stir in cream and garam masala and simmer 5 minutes more.
+
+# Chana Masala | Indian | main | vegan | 40 mins | Easy | 4 | quick weekday, healthy
+2 cups boiled chickpeas; 2 onions, chopped; 2 tomatoes, chopped; 1 tbsp ginger garlic paste; 2 green chillies; 1 tsp cumin seeds; 1 tsp coriander powder; 1 tsp garam masala; 1/2 tsp amchur or 1 tsp lemon juice; 2 tbsp oil; salt to taste
+> Heat oil, crackle cumin and saute onions until deep golden, about 8 minutes. > Add ginger garlic paste and green chillies and cook for a minute. > Add tomatoes and spices and cook until the oil separates. > Add chickpeas with one cup water and simmer for 15 minutes, mashing a few. > Finish with lemon juice and coriander.
+
+# Rajma Masala | Indian | Main Course | veg | 1 hr | medium | 4 | weekday
+1 cup rajma, soaked overnight; 2 onions, chopped; 3 tomatoes, pureed; 1 tbsp ginger garlic paste; 1 tsp cumin seeds; 1 tsp red chilli powder; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp ghee; salt to taste
+> Pressure cook the soaked rajma with salt for 6 whistles until soft. > Heat ghee, add cumin and cook onions until brown. > Add ginger garlic paste, tomato puree and spices and cook for 10 minutes. > Add rajma with its liquid and simmer for 20 minutes until thick and creamy. > Serve with steamed rice.
+
+# Aloo Gobi | Indian | main | vegan | 30 mins | easy | 3 | quick weekday
+2 potatoes, cubed; 1 small cauliflower, cut into florets; 1 onion, chopped; 1 tomato, chopped; 1 tsp ginger, grated; 1 tsp cumin seeds; 1/2 tsp turmeric; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Heat oil and crackle the cumin. > Add onion and ginger and saute for 3 minutes. > Add potatoes, cauliflower, turmeric, coriander powder and salt and toss well. > Cover and cook on low heat for 15 minutes, stirring now and then. > Add tomato and garam masala and cook uncovered for 3 minutes.
+
+# Jeera Aloo | Indian | Side | vegan | 20 mins | easy | 2 | quick weekday
+3 boiled potatoes, cubed; 1.5 tsp cumin seeds; 1 green chilli, chopped; 1/2 tsp turmeric; 1/2 tsp red chilli powder; 1 tsp lemon juice; 2 tbsp oil; salt to taste; coriander to garnish
+> Heat oil and let the cumin seeds crackle. > Add green chilli, turmeric and chilli powder. > Toss in the potatoes and salt and fry for 6 minutes until crisp at the edges. > Squeeze over lemon and add coriander.
+
+# Bhindi Masala | Indian | Main Course | vegan | 30 mins | Easy | 3 | weekday, healthy
+250 g bhindi, sliced; 1 onion, sliced; 1 tomato, chopped; 1/2 tsp cumin seeds; 1/2 tsp turmeric; 1 tsp coriander powder; 1/2 tsp chilli powder; 1/2 tsp amchur; 2 tbsp oil; salt to taste
+> Wash and dry the okra completely before slicing so it does not turn slimy. > Fry the okra in oil for 8 minutes until lightly crisp, then set aside. > In the same pan cook cumin and onion until soft. > Add tomato and spices and cook for 3 minutes. > Return the okra, add salt and toss for 2 minutes.
+
+# Baingan Bharta | Indian | Main Course | vegan | 45 mins | medium | 3 | weekday
+1 large brinjal; 1 onion, chopped; 2 tomatoes, chopped; 3 garlic cloves, chopped; 1 green chilli; 1/2 tsp red chilli powder; 1/2 tsp garam masala; 2 tbsp mustard oil; salt to taste; coriander
+> Rub the brinjal with oil and roast directly over a flame for 15 minutes, turning, until charred all over. > Cool, peel and mash the flesh. > Heat oil and saute garlic, onion and green chilli until soft. > Add tomatoes and spices and cook for 5 minutes. > Stir in the mashed brinjal and salt and cook for 5 minutes. Garnish with coriander.
+
+# Mixed Vegetable Curry | Indian | main | veg | 40 mins | easy | 4 | healthy
+1 carrot, diced; 1 potato, diced; 1/2 cup green beans, chopped; 1/2 cup peas; 1/2 cauliflower, florets; 1 onion, chopped; 2 tomatoes, pureed; 1 tsp ginger garlic paste; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp curd; 2 tbsp oil; salt to taste
+> Saute onion in oil until golden, then add ginger garlic paste. > Add tomato puree and spices and cook for 6 minutes. > Add all vegetables, salt and one cup water. > Cover and simmer for 15 minutes until the vegetables are tender. > Stir in whisked curd off the heat.
+
+# Malai Kofta | Indian | Main Course | veg | 1 hr 10 min | hard | 4 | festive, party
+200 g paneer, grated; 2 boiled potatoes, mashed; 2 tbsp cornflour; 10 cashews, chopped; 1 tbsp raisins; 3 tomatoes; 1 onion; 15 cashews for gravy; 1/4 cup cream; 1 tsp kashmiri chilli powder; 1/2 tsp garam masala; oil for frying; salt to taste
+> Mix paneer, potato, cornflour and salt into a dough. > Stuff each ball with chopped cashews and raisins and shape smooth koftas. > Deep fry the koftas on medium heat for 4 minutes until golden. > Boil tomatoes, onion and cashews for 10 minutes and blend smooth. > Cook the puree with chilli powder and salt for 10 minutes. > Add cream and garam masala and simmer for 2 minutes. > Place koftas in a dish and pour the hot gravy over just before serving.
+
+# Dum Aloo | Indian | Main Course | veg | 50 mins | medium | 4 | festive
+12 baby potatoes, boiled and peeled; 1 cup curd; 1 tsp kashmiri chilli powder; 1 tsp fennel powder; 1/2 tsp dry ginger powder; 1/2 tsp garam masala; pinch of hing; 2 cloves; 1 bay leaf; 3 tbsp mustard oil; salt to taste
+> Prick the potatoes with a fork and fry in oil for 8 minutes until golden. > In the same oil add cloves, bay leaf and hing. > Whisk curd with chilli powder, fennel, dry ginger and salt and add on low heat, stirring so it does not split. > Add potatoes and half a cup of water. > Cover tightly and cook on low heat for 15 minutes. > Sprinkle garam masala and rest for 5 minutes before serving.
+
+# Aloo Matar | Indian | main | vegan | 30 mins | easy | 3 | quick weekday
+2 potatoes, cubed; 1 cup peas; 1 onion, chopped; 2 tomatoes, chopped; 1 tsp ginger, grated; 1/2 tsp cumin seeds; 1/2 tsp turmeric; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Heat oil and crackle cumin, then saute onion and ginger. > Add tomatoes and spices and cook until mushy. > Add potatoes, peas, salt and one and a half cups of water. > Pressure cook for 2 whistles or simmer covered for 15 minutes. > Sprinkle garam masala and serve with puri or roti.
+
+# Palak Dal | Indian | Main Course | vegan | 35 mins | easy | 4 | healthy, weekday
+1 cup moong dal; 2 cups spinach, chopped; 1 tomato, chopped; 3 garlic cloves; 1 tsp cumin seeds; 1/2 tsp turmeric; 2 dried red chillies; 1 tbsp oil; salt to taste
+> Pressure cook moong dal with turmeric and 3 cups water for 3 whistles. > Heat oil and add cumin, garlic and red chillies. > Add tomato and cook for 2 minutes, then add spinach and wilt for 2 minutes. > Pour in the dal, add salt and simmer for 5 minutes. > Serve hot with rice.
+
+# Moong Dal Khichdi | Indian | Main Course | Vegetarian | 30 mins | easy | 3 | healthy, quick weekday
+1/2 cup rice; 1/2 cup moong dal; 1 tsp cumin seeds; 1/2 tsp turmeric; pinch of hing; 1 tbsp ghee; 4 cups water; salt to taste
+> Rinse rice and dal together until the water runs clear. > Heat ghee in a pressure cooker and add cumin and hing. > Add rice, dal, turmeric, salt and water. > Pressure cook for 4 whistles and let the pressure release naturally. > Mash lightly and serve with curd or papad.
+
+# Vegetable Pulao | indian | Main Course | vegan | 35 mins | easy | 4 | weekday, party
+1 cup basmati rice, soaked; 1 carrot, diced; 1/2 cup peas; 1/2 cup beans, chopped; 1 onion, sliced; 1 bay leaf; 4 cloves; 1 small cinnamon stick; 2 cardamom; 1 tsp ginger garlic paste; 2 tbsp oil; salt to taste; 2 cups water
+> Heat oil and add bay leaf, cloves, cinnamon and cardamom. > Add onion and cook until golden, then ginger garlic paste. > Add the vegetables and saute for 3 minutes. > Add drained rice, salt and water and bring to a boil. > Cover and cook on low heat for 15 minutes, then rest 5 minutes and fluff with a fork.
+
+# Jeera Rice | Indian | side | vegan | 25 mins | easy | 3 | quick weekday
+1 cup basmati rice, soaked 20 mins; 1.5 tsp cumin seeds; 1 bay leaf; 1 tbsp ghee or oil; 2 cups water; salt to taste
+> Heat ghee and crackle cumin with the bay leaf. > Add drained rice and fry gently for 2 minutes. > Pour in water and salt and bring to a boil. > Cover and cook on low heat for 12 minutes until the water is absorbed.
+
+# Lemon Rice | indian | Main Course | vegan | 15 mins | easy | 2 | quick weekday
+2 cups cooked rice; 2 tbsp lemon juice; 2 tbsp peanuts; 1 tsp mustard seeds; 1 tsp chana dal; 8 curry leaves; 1 green chilli, slit; 1/2 tsp turmeric; pinch of hing; 1 tbsp oil; salt to taste
+> Heat oil and fry peanuts until crunchy, then set aside. > Add mustard seeds, chana dal, curry leaves, green chilli and hing. > Add turmeric, then the cooked rice and salt and toss well. > Turn off the heat and mix in lemon juice and peanuts.
+
+# Curd Rice | Indian | Main | veg | 15 mins | Easy | 2 | quick weekday, healthy
+2 cups cooked rice; 1 cup curd; 1/4 cup milk; 1 tsp mustard seeds; 8 curry leaves; 1 green chilli, chopped; 1/2 tsp ginger, grated; 1 tbsp oil; salt to taste; 2 tbsp pomegranate seeds
+> Mash the rice lightly while still warm. > Mix in curd, milk and salt. > Heat oil and crackle mustard seeds, curry leaves, ginger and green chilli. > Pour the tempering over the rice and top with pomegranate.
+
+# Vegetable Biryani | Indian | Main Course | veg | 1 hour 15 mins | hard | 5 | festive, party
+1.5 cups basmati rice; 2 cups mixed vegetables; 2 onions, thinly sliced; 1/2 cup curd; 1 tbsp ginger garlic paste; 2 tsp biryani masala or garam masala; handful mint leaves; handful coriander; pinch of saffron; 2 tbsp milk; 3 tbsp ghee; 2 bay leaves; 4 cloves; 3 cardamom; salt to taste
+> Soak rice for 30 minutes, then boil with whole spices and salt until 70 percent cooked and drain. > Fry onions in ghee until deep brown and crisp, and keep half aside. > Add ginger garlic paste, vegetables, curd, garam masala and salt and cook for 10 minutes. > Layer half the rice over the vegetables, then mint, coriander and fried onions. > Add the remaining rice and drizzle saffron milk and ghee on top. > Cover tightly and cook on the lowest heat for 20 minutes. > Rest for 10 minutes before opening and serve with raita.
+
+# Pav Bhaji | Indian | Main Course | veg | 45 mins | medium | 4 | party, weekday
+3 potatoes, boiled; 1 cup cauliflower; 1/2 cup peas; 1 capsicum, finely chopped; 2 onions, finely chopped; 3 tomatoes, chopped; 1 tbsp ginger garlic paste; 2 tbsp pav bhaji masala; 4 tbsp butter; 8 pav; 1 lemon; coriander; salt to taste
+> Boil cauliflower and peas until soft. > Melt butter and saute half the onions with ginger garlic paste. > Add capsicum and tomatoes and cook until mushy, about 8 minutes. > Add boiled vegetables, potatoes, pav bhaji masala and salt and mash thoroughly with a masher. > Simmer with half a cup of water for 10 minutes. > Toast the pav with butter on a tawa. > Serve bhaji topped with butter, raw onion, coriander and lemon.
+
+# Sambar | Indian | Main Course | vegan | 45 mins | medium | 5 | healthy, weekday
+3/4 cup toor dal; 1 drumstick or 1 carrot, chopped; 1 small brinjal, cubed; 1 onion, quartered; 1 tomato, chopped; 2 tbsp sambar powder; 1 tbsp tamarind pulp; 1 tsp mustard seeds; 10 curry leaves; 2 dried red chillies; pinch of hing; 1 tbsp oil; salt to taste
+> Pressure cook dal with turmeric until mushy and mash well. > Boil the vegetables in 2 cups water with tamarind, salt and sambar powder for 10 minutes. > Add the mashed dal and simmer for 10 minutes. > Heat oil and crackle mustard seeds, red chillies, curry leaves and hing. > Pour the tempering into the sambar and serve with rice or idli.
+
+# Tomato Rasam | Indian | Soup | vegan | 25 mins | easy | 4 | healthy, quick weekday
+3 tomatoes, chopped; 1 tbsp tamarind pulp; 1 tsp black pepper, crushed; 1 tsp cumin; 4 garlic cloves, crushed; 1 tsp mustard seeds; 8 curry leaves; pinch of hing; 1/4 tsp turmeric; 1 tbsp oil; salt to taste; coriander
+> Boil tomatoes, tamarind, turmeric, salt and 3 cups of water for 10 minutes. > Crush pepper, cumin and garlic and add to the pot. > Simmer for 5 minutes until frothy but do not boil hard. > Temper mustard seeds, curry leaves and hing in oil and pour over. > Add coriander and serve as a soup or with rice.
+
+# Kadhi Pakora | Indian | Main Course | veg | 50 mins | medium | 4 | weekday
+1 cup sour curd; 4 tbsp besan; 1/2 tsp turmeric; 1 onion, sliced; 1/2 cup besan for pakoras; 1 tsp cumin seeds; 1/2 tsp fenugreek seeds; 2 dried red chillies; 8 curry leaves; 2 tbsp oil; oil for frying; salt to taste
+> Whisk curd, 4 tablespoons besan, turmeric, salt and 3 cups water until smooth. > Mix sliced onion with besan, salt and a little water and fry small pakoras until golden. > Heat oil and temper cumin, fenugreek, red chillies and curry leaves. > Pour in the curd mixture and simmer on low heat for 20 minutes, stirring often. > Add the pakoras 5 minutes before serving.
+
+# Lauki Chana Dal | Indian | Main Course | vegan | 40 mins | easy | 4 | healthy
+1/2 cup chana dal, soaked; 2 cups bottle gourd, cubed; 1 tomato, chopped; 1 tsp ginger, grated; 1 tsp cumin seeds; 1/2 tsp turmeric; 1 tsp coriander powder; pinch of hing; 1 tbsp oil; salt to taste
+> Heat oil and add cumin, hing and ginger. > Add tomato and spices and cook for 2 minutes. > Add soaked chana dal, lauki, salt and 2 cups water. > Pressure cook for 3 whistles. > Mash a little and garnish with coriander.
+
+# Palak Corn | Indian | Main Course | veg | 25 mins | easy | 3 | quick weekday, healthy
+1 bunch spinach, blanched and pureed; 1 cup sweet corn; 1 onion, chopped; 1 tsp ginger garlic paste; 1/2 tsp cumin seeds; 1/2 tsp garam masala; 2 tbsp cream; 1 tbsp butter; salt to taste
+> Melt butter and crackle cumin. > Add onion and ginger garlic paste and cook for 4 minutes. > Add spinach puree, corn and salt and simmer for 6 minutes. > Stir in cream and garam masala and serve with roti.
+
+# Besan Capsicum Sabzi | Indian | main | VEG | 20 mins | Easy | 2 | quick weekday
+3 capsicum, chopped; 3 tbsp besan; 1/2 tsp mustard seeds; 1/2 tsp turmeric; 1 tsp coriander powder; 1/2 tsp red chilli powder; pinch of hing; 2 tbsp oil; salt to taste
+> Dry roast besan in a pan until fragrant and set aside. > Heat oil and add mustard seeds and hing. > Add capsicum, turmeric and salt and cook covered for 5 minutes. > Sprinkle roasted besan, chilli powder and coriander powder and toss for 3 minutes until the besan coats the capsicum.
+
+# Soya Chunks Curry | Indian | Main Course | vegan | 35 mins | easy | 3 | healthy, weekday
+1 cup soya chunks; 2 onions, chopped; 2 tomatoes, pureed; 1 tsp ginger garlic paste; 1 tsp red chilli powder; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Boil soya chunks in salted water for 5 minutes, then squeeze out the water. > Saute onions in oil until golden and add ginger garlic paste. > Add tomato puree and spices and cook for 8 minutes. > Add soya chunks and a cup of water and simmer for 10 minutes.
+
+# Tofu Bhurji | Indian | Main | vegan | 15 mins | easy | 2 | quick weekday, healthy
+200 g firm tofu, crumbled; 1 onion, chopped; 1 tomato, chopped; 1/2 capsicum, chopped; 1 green chilli; 1/4 tsp turmeric; 1/2 tsp cumin seeds; 1 tbsp oil; salt to taste; coriander
+> Heat oil and crackle cumin, then saute onion and green chilli. > Add capsicum and tomato and cook for 3 minutes. > Add turmeric, salt and crumbled tofu. > Cook for 4 minutes, stirring, and finish with coriander.
+
+# Aloo Palak | Indian | Main Course | vegan | 30 mins | Easy | 3 | weekday, healthy
+2 potatoes, cubed; 1 bunch spinach, chopped; 1 onion, chopped; 2 garlic cloves, chopped; 1 tsp cumin seeds; 1/2 tsp turmeric; 1/2 tsp red chilli powder; 2 tbsp oil; salt to taste
+> Heat oil and crackle cumin, then add garlic and onion. > Add potatoes, turmeric, chilli powder and salt. > Cover and cook for 10 minutes until the potatoes are nearly done. > Add spinach and cook uncovered for 5 minutes until wilted and dry.
+
+# Masoor Dal | Indian | Main Course | vegan | 25 min | easy | 4 | quick weekday, healthy
+1 cup masoor dal; 1 onion, chopped; 1 tomato, chopped; 1 tsp ginger garlic paste; 1/2 tsp turmeric; 1 tsp cumin seeds; 1/2 tsp red chilli powder; 1 tbsp oil; salt to taste; coriander
+> Boil masoor dal with turmeric and 3 cups water for 15 minutes until soft. > Heat oil and crackle cumin. > Add onion, ginger garlic paste and tomato and cook for 4 minutes. > Add chilli powder and the cooked dal and simmer for 3 minutes.
+
+# Vegetable Korma | Indian | Main Course | veg | 45 mins | medium | 4 | party, festive
+2 cups mixed vegetables; 1 onion, sliced; 1/4 cup grated coconut; 12 cashews; 2 green chillies; 1/2 cup curd; 1 tsp ginger garlic paste; 1/2 tsp garam masala; 2 cardamom; 2 cloves; 2 tbsp ghee; salt to taste
+> Blend coconut, cashews and green chillies with a little water into a smooth paste. > Heat ghee with cardamom and cloves, then cook onion until golden. > Add ginger garlic paste and the vegetables and saute for 4 minutes. > Add the coconut paste, curd, salt and a cup of water. > Simmer covered for 15 minutes until the vegetables are tender and finish with garam masala.
+
+# Gobi Matar | Indian | main | vegan | 30 mins | easy | 3 | quick weekday
+1 medium cauliflower, florets; 1 cup peas; 1 tomato, chopped; 1 tsp ginger, grated; 1 tsp cumin seeds; 1/2 tsp turmeric; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Heat oil and add cumin and ginger. > Add cauliflower, peas, turmeric and salt and stir well. > Cover and cook on low for 12 minutes. > Add tomato, coriander powder and garam masala and cook uncovered for 4 minutes.
+
+# Khatta Meetha Kaddu | Indian | Side | vegan | 30 mins | Easy | 3 | festive
+500 g pumpkin, cubed; 1 tsp fenugreek seeds; 1/2 tsp turmeric; 1 tsp red chilli powder; 1 tbsp jaggery; 1 tsp amchur or lemon juice; 1/2 tsp fennel seeds; 2 tbsp oil; salt to taste
+> Heat oil and add fenugreek and fennel seeds. > Add pumpkin, turmeric, chilli powder and salt and mix. > Cover and cook on low heat for 15 minutes until the pumpkin is soft. > Mash lightly, stir in jaggery and lemon juice and cook 2 more minutes.
+
+# Paneer Tikka Masala | Indian | Main Course | veg | 50 mins | medium | 4 | party
+250 g paneer, cubed; 1 capsicum, cubed; 1 onion, cubed; 1/2 cup curd; 2 tsp kashmiri chilli powder; 1 tsp garam masala; 3 tomatoes, pureed; 1 tsp ginger garlic paste; 2 tbsp cream; 1 tsp kasuri methi; 2 tbsp oil; salt to taste
+> Marinate paneer, capsicum and onion in curd, half the chilli powder, garam masala and salt for 20 minutes. > Grill or pan sear the marinated pieces for 6 minutes until charred. > Cook ginger garlic paste and tomato puree with the remaining chilli powder for 10 minutes. > Add cream and kasuri methi. > Fold in the grilled paneer and vegetables and simmer 2 minutes.
+
+# Butter Chicken | Indian | Main Course | non veg | 1 hr | medium | 4 | party, festive
+500 g boneless chicken; 1/2 cup curd; 2 tsp kashmiri chilli powder; 1 tbsp ginger garlic paste; 4 tomatoes, pureed; 3 tbsp butter; 1/4 cup cream; 10 cashews, soaked; 1 tsp garam masala; 1 tsp kasuri methi; 1 tsp sugar; salt to taste
+> Marinate chicken in curd, half the chilli powder, half the ginger garlic paste and salt for 30 minutes. > Sear the chicken in a hot pan for 8 minutes until browned and set aside. > Melt butter, add remaining ginger garlic paste, tomato puree and chilli powder and cook for 10 minutes. > Blend in soaked cashews with a little water for a silky sauce. > Add chicken, sugar and garam masala and simmer for 10 minutes. > Stir in cream and crushed kasuri methi.
+
+# Home Style Chicken Curry | Indian | Main Course | Non-Veg | 50 mins | medium | 4 | weekday
+500 g chicken pieces; 2 onions, chopped; 2 tomatoes, chopped; 1 tbsp ginger garlic paste; 1/2 tsp turmeric; 1.5 tsp red chilli powder; 2 tsp coriander powder; 1 tsp garam masala; 2 bay leaves; 3 tbsp oil; salt to taste; coriander
+> Heat oil with bay leaves and fry onions until deep brown, about 10 minutes. > Add ginger garlic paste and cook for 2 minutes. > Add tomatoes and all spices and cook until the oil separates. > Add chicken and sear for 5 minutes, then add one cup of hot water. > Cover and simmer for 25 minutes until the chicken is cooked through. > Garnish with coriander.
+
+# Chicken Tikka | Indian | Starter | non-veg | 45 mins | medium | 3 | party, evening snack
+400 g boneless chicken, cubed; 1/2 cup thick curd; 1 tbsp ginger garlic paste; 2 tsp kashmiri chilli powder; 1 tsp garam masala; 1 tbsp lemon juice; 1 tbsp oil; 1 onion, cut in petals; 1 capsicum, cubed; salt to taste; chaat masala
+> Mix curd, ginger garlic paste, spices, lemon juice, oil and salt. > Coat chicken, onion and capsicum and marinate for 30 minutes. > Thread onto skewers. > Grill or cook in a hot pan for 12 minutes, turning, until charred and cooked through. > Sprinkle chaat masala and serve with green chutney.
+
+# Chicken Biryani | Indian | Main Course | nonveg | 1 hr 30 mins | hard | 5 | festive, party
+500 g chicken pieces; 2 cups basmati rice; 3 onions, sliced; 1 cup curd; 1 tbsp ginger garlic paste; 2 tsp biryani masala or garam masala; 1 tsp red chilli powder; handful mint; handful coriander; pinch of saffron; 2 tbsp milk; 4 tbsp ghee; 2 bay leaves; 4 cardamom; 4 cloves; salt to taste
+> Marinate chicken with curd, ginger garlic paste, chilli powder, garam masala, mint and salt for 1 hour. > Fry onions in ghee until crisp and brown, and mix half into the chicken. > Boil soaked rice with whole spices and salt until 70 percent done and drain. > Cook the marinated chicken in a heavy pot for 15 minutes. > Layer the rice over the chicken, top with fried onions, herbs, saffron milk and ghee. > Seal the pot and cook on the lowest heat for 25 minutes. > Rest 10 minutes and fluff gently from the side.
+
+# Mutton Rogan Josh | Indian | Main Course | Non Veg | 1 hr 45 min | hard | 4 | festive
+500 g mutton pieces; 1 cup curd; 2 tsp kashmiri chilli powder; 1 tsp fennel powder; 1 tsp dry ginger powder; 4 cardamom; 4 cloves; 1 cinnamon stick; 2 bay leaves; pinch of hing; 4 tbsp mustard oil; salt to taste
+> Heat mustard oil until it smokes, then cool slightly. > Add whole spices and hing and sear the mutton for 10 minutes until browned. > Mix chilli powder with a little water and add to the pot. > Whisk curd with fennel and dry ginger and add slowly, stirring constantly. > Add 2 cups hot water and salt. > Cover and simmer for 1 hour until the mutton is tender. > Uncover and reduce the gravy to coat the meat.
+
+# Goan Fish Curry | Indian | Main Course | non veg | 40 mins | medium | 3 | weekday
+400 g fish fillets; 1 cup grated coconut; 4 kashmiri dried red chillies; 1 tsp coriander seeds; 1/2 tsp cumin seeds; 1/2 tsp turmeric; 1 tbsp tamarind pulp; 1 onion, sliced; 2 green chillies, slit; 2 tbsp oil; salt to taste
+> Rub fish with turmeric and salt and rest for 10 minutes. > Blend coconut, red chillies, coriander seeds, cumin and tamarind into a smooth paste. > Saute onion and green chillies in oil until soft. > Add the paste and 1.5 cups of water and simmer for 8 minutes. > Slide in the fish and simmer gently for 6 minutes without stirring.
+
+# Tawa Fish Fry | Indian | Starter | Non-Veg | 30 mins | easy | 2 | evening snack, weekday
+4 surmai or pomfret slices; 1 tsp ginger garlic paste; 1 tsp red chilli powder; 1/2 tsp turmeric; 1 tbsp lemon juice; 3 tbsp rava; 2 tbsp oil; salt to taste
+> Rub fish with ginger garlic paste, chilli powder, turmeric, lemon juice and salt. > Rest for 15 minutes. > Coat both sides with rava. > Shallow fry on a hot tawa for 4 minutes per side until crisp.
+
+# Prawn Masala | Indian | Main Course | non-veg | 35 mins | medium | 3 | party
+300 g prawns, cleaned; 2 onions, chopped; 2 tomatoes, chopped; 1 tbsp ginger garlic paste; 1/2 tsp turmeric; 1.5 tsp red chilli powder; 1 tsp coriander powder; 1/2 tsp garam masala; 8 curry leaves; 2 tbsp oil; salt to taste
+> Marinate prawns with turmeric and salt for 10 minutes. > Heat oil with curry leaves and saute onions until golden. > Add ginger garlic paste, tomatoes and spices and cook until thick. > Add prawns and cook for 5 minutes until they curl and turn pink. > Sprinkle garam masala and serve.
+
+# Egg Curry | Indian | Main Course | egg | 35 mins | easy | 3 | weekday
+4 boiled eggs; 2 onions, chopped; 2 tomatoes, pureed; 1 tsp ginger garlic paste; 1/2 tsp turmeric; 1 tsp red chilli powder; 1 tsp coriander powder; 1/2 tsp garam masala; 2 tbsp oil; salt to taste
+> Make shallow slits on the boiled eggs and fry them with a pinch of turmeric for 2 minutes. > In the same oil saute onions until brown. > Add ginger garlic paste, tomato puree and spices and cook for 8 minutes. > Add one cup of water and simmer for 5 minutes. > Add the eggs and simmer for 3 minutes.
+
+# Egg Bhurji | Indian | Breakfast | eggetarian | 15 mins | easy | 2 | breakfast, quick weekday
+4 eggs; 1 onion, chopped; 1 tomato, chopped; 1 green chilli, chopped; 1/4 tsp turmeric; 1/4 tsp red chilli powder; 1 tbsp butter; salt to taste; coriander
+> Melt butter and saute onion and green chilli until soft. > Add tomato, turmeric, chilli powder and salt and cook for 2 minutes. > Pour in beaten eggs and stir gently on low heat for 3 minutes. > Garnish with coriander and serve with pav.
+
+# Chicken Keema Matar | Indian | Main Course | non veg | 40 mins | medium | 4 | weekday
+500 g chicken mince; 1 cup peas; 2 onions, chopped; 2 tomatoes, chopped; 1 tbsp ginger garlic paste; 1 tsp red chilli powder; 1 tsp coriander powder; 1 tsp garam masala; 2 tbsp oil; salt to taste
+> Saute onions in oil until golden, then add ginger garlic paste. > Add mince and cook on high heat for 8 minutes, breaking up lumps. > Add tomatoes and spices and cook for 6 minutes. > Add peas and half a cup of water, cover and cook for 10 minutes.
+
+# Kerala Vegetable Stew | Indian | Main Course | vegan | 35 mins | easy | 4 | healthy
+2 potatoes, cubed; 1 carrot, cubed; 1/2 cup green beans; 1/2 cup peas; 1 onion, sliced; 1 inch ginger, julienned; 2 green chillies, slit; 1.5 cups coconut milk; 4 cloves; 1 cinnamon stick; 10 curry leaves; 1 tbsp coconut oil; salt to taste
+> Heat coconut oil and add cloves, cinnamon and curry leaves. > Add onion, ginger and green chillies and cook until soft. > Add vegetables, salt and one cup water and cook covered for 12 minutes. > Stir in coconut milk and heat gently for 3 minutes without boiling. > Serve with appam or rice.
+
+# Tandoori Chicken | Indian | Starter | Non Veg | 1 hr 20 mins | medium | 4 | party
+1 kg chicken legs; 1 cup thick curd; 2 tbsp lemon juice; 1 tbsp ginger garlic paste; 2 tsp kashmiri chilli powder; 1 tsp garam masala; 1 tsp kasuri methi; 2 tbsp mustard oil; salt to taste; 1 onion, sliced into rings
+> Make deep cuts in the chicken and rub with lemon juice, salt and chilli powder. > Rest for 15 minutes. > Mix curd, ginger garlic paste, garam masala, kasuri methi and mustard oil and coat the chicken. > Marinate for at least 40 minutes. > Roast in a very hot oven or covered pan for 25 minutes, turning once, until charred. > Serve with onion rings and lemon.
+
+# Chicken Saagwala | Indian | Main Course | non-veg | 45 mins | medium | 4 | healthy
+500 g boneless chicken; 2 bunches spinach, blanched and pureed; 2 onions, chopped; 1 tomato, chopped; 1 tbsp ginger garlic paste; 1 tsp cumin seeds; 1 tsp garam masala; 3 tbsp curd; 2 tbsp oil; salt to taste
+> Marinate chicken with curd and salt for 15 minutes. > Saute onions with cumin until golden and add ginger garlic paste. > Add tomato and cook for 3 minutes. > Add chicken and cook for 10 minutes until it is no longer pink. > Add spinach puree and garam masala and simmer for 10 minutes.

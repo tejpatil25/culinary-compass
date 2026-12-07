@@ -1,0 +1,225 @@
+name,synonyms,category,animal,jain_avoid,staple,allergens,kcal,protein,carbs,fat,g_per_unit,g_per_cup
+onion,onions;pyaz;kanda;red onion;shallot;shallots,vegetable,none,1,0,,40,1.1,9.3,0.1,110,160
+tomato,tomatoes;tamatar;cherry tomatoes;tomato chopped,vegetable,none,0,0,,18,0.9,3.9,0.2,120,180
+potato,potatoes;aloo;baby potatoes,vegetable,none,1,0,,77,2,17,0.1,170,150
+bell pepper,bell peppers;capsicum;capsicums;shimla mirch;green capsicum;red capsicum;yellow capsicum;red bell pepper;yellow bell pepper;green bell pepper,vegetable,none,0,0,,26,1,6,0.3,150,150
+spinach,palak;spinach leaves;baby spinach;spinach puree;palak puree,vegetable,none,0,0,,23,2.9,3.6,0.4,10,30
+carrot,carrots;gajar,vegetable,none,1,0,,41,0.9,10,0.2,60,128
+cauliflower,gobi;phool gobi;cauliflower florets,vegetable,none,0,0,,25,1.9,5,0.3,600,107
+cabbage,patta gobi;purple cabbage;red cabbage,vegetable,none,0,0,,25,1.3,6,0.1,900,89
+green peas,peas;matar;frozen peas;green peas frozen,vegetable,none,0,0,,81,5.4,14,0.4,1,145
+french beans,green beans;beans;french bean,vegetable,none,0,0,,31,1.8,7,0.2,6,110
+cucumber,cucumbers;kakdi;kheera,vegetable,none,0,0,,15,0.7,3.6,0.1,300,120
+eggplant,brinjal;baingan;aubergine;bharta baingan,vegetable,none,0,0,,25,1,6,0.2,250,82
+okra,bhindi;lady finger;ladies finger,vegetable,none,0,0,,33,1.9,7.5,0.2,12,100
+mushroom,mushrooms;button mushrooms;button mushroom,vegetable,none,1,0,,22,3.1,3.3,0.3,18,70
+zucchini,courgette;zucchinis,vegetable,none,0,0,,17,1.2,3.1,0.3,200,124
+broccoli,broccoli florets,vegetable,none,0,0,,34,2.8,7,0.4,300,91
+sweet corn,corn;corn kernels;makai;bhutta;sweetcorn;corn cob;corn on the cob;corn cobs,vegetable,none,0,0,,86,3.3,19,1.4,150,150
+garlic,lehsun;lahsun;garlic cloves;garlic clove;garlic pod,vegetable,none,1,0,,149,6.4,33,0.5,4,136
+ginger,adrak;galangal;ginger paste;ginger juliennes,vegetable,none,1,0,,80,1.8,18,0.8,6,96
+green chilli,green chillies;hari mirch;green chili;green chilies;chilli;chillies;thai chillies;bird eye chillies;red chilli fresh;fresh red chilli;long red chilli,vegetable,none,0,0,,40,2,9,0.2,4,75
+dried red chilli,dried red chillies;dry red chilli;sukhi lal mirch;whole red chilli,spice,none,0,0,,318,12,57,17,1,40
+lemon,lemons;lime;limes;nimbu;lemon juice;lime juice,fruit,none,0,0,,29,1.1,9,0.3,60,240
+coriander,cilantro;dhania;coriander leaves;fresh coriander;dhaniya,herb,none,0,0,,23,2.1,3.7,0.5,1,16
+mint,pudina;mint leaves,herb,none,0,0,,44,3.3,8,0.7,1,20
+curry leaves,kadi patta;curry leaf;kadhi patta,herb,none,0,0,,108,6,18,1,0.3,10
+spring onion,spring onions;scallion;scallions;green onion;green onions,vegetable,none,1,0,,32,1.8,7,0.2,15,100
+lettuce,iceberg lettuce;lettuce leaves;romaine,vegetable,none,0,0,,15,1.4,2.9,0.2,300,36
+beetroot,beet;beets;chukandar,vegetable,none,1,0,,43,1.6,10,0.2,130,136
+sweet potato,sweet potatoes;shakarkand,vegetable,none,1,0,,86,1.6,20,0.1,130,133
+pumpkin,kaddu;red pumpkin;yellow pumpkin,vegetable,none,0,0,,26,1,6.5,0.1,1000,116
+bottle gourd,lauki;dudhi;ghiya,vegetable,none,0,0,,15,0.6,3.4,0.02,800,116
+radish,mooli;daikon,vegetable,none,1,0,,16,0.7,3.4,0.1,150,116
+avocado,avocados,fruit,none,0,0,,160,2,8.5,14.7,150,150
+olives,olive;black olives;green olives,vegetable,none,0,0,,115,0.8,6,10.7,4,135
+jalapeno,jalapenos;jalapeno peppers,vegetable,none,0,0,,29,0.9,6.5,0.4,14,90
+basil,basil leaves;thai basil;tulsi,herb,none,0,0,,23,3.2,2.6,0.6,0.5,21
+parsley,parsley leaves,herb,none,0,0,,36,3,6,0.8,1,60
+celery,celery stick;celery sticks,vegetable,none,0,0,,16,0.7,3,0.2,40,101
+lemongrass,lemon grass;lemongrass stalk,herb,none,0,0,,99,1.8,25,0.5,20,67
+lime leaves,kaffir lime leaves;makrut lime leaves,herb,none,0,0,,0,0,0,0,0.5,10
+bok choy,pak choi;pak choy,vegetable,none,0,0,,13,1.5,2.2,0.2,100,70
+sprouts,moong sprouts;bean sprouts;mung bean sprouts;sprouted moong;matki sprouts;moth sprouts;mixed sprouts,legume,none,0,0,,30,3,6,0.2,1,104
+raw mango,kairi;green mango,fruit,none,0,0,,60,0.8,15,0.4,200,165
+fenugreek leaves,methi;methi leaves;fresh methi,herb,none,0,0,,49,4.4,6,0.9,1,20
+raw papaya,green papaya,vegetable,none,0,0,,39,0.6,10,0.1,500,140
+banana,bananas;kela;ripe banana;frozen banana,fruit,none,0,0,,89,1.1,23,0.3,120,150
+mango,mangoes;aam;mango pulp;alphonso mango,fruit,none,0,0,,60,0.8,15,0.4,200,165
+apple,apples,fruit,none,0,0,,52,0.3,14,0.2,180,125
+strawberry,strawberries,fruit,none,0,0,,32,0.7,7.7,0.3,12,150
+blueberry,blueberries;mixed berries;berries,fruit,none,0,0,,57,0.7,14,0.3,1,148
+orange,oranges;santra;orange juice;mosambi,fruit,none,0,0,,47,0.9,12,0.1,150,240
+pineapple,ananas;pineapple chunks,fruit,none,0,0,,50,0.5,13,0.1,900,165
+watermelon,tarbooz;watermelon cubes,fruit,none,0,0,,30,0.6,7.6,0.2,3000,152
+pomegranate,anar;pomegranate seeds;pomegranate pearls;pomegranate juice,fruit,none,0,0,,83,1.7,19,1.2,250,174
+papaya,ripe papaya,fruit,none,0,0,,43,0.5,11,0.3,500,145
+dates,date;khajur;seedless dates,fruit,none,0,0,,282,2.5,75,0.4,8,147
+coconut,grated coconut;fresh coconut;desiccated coconut;coconut flakes;nariyal;dry coconut;copra;coconut chips,nut_seed,none,0,0,,354,3.3,15,33,400,80
+grapes,grape;green grapes;black grapes,fruit,none,0,0,,69,0.7,18,0.2,5,151
+kiwi,kiwis;kiwi fruit,fruit,none,0,0,,61,1.1,15,0.5,75,180
+guava,guavas;amrood;peru,fruit,none,0,0,,68,2.6,14,1,100,165
+chikoo,sapota;chiku,fruit,none,0,0,,83,0.4,20,1.1,100,170
+muskmelon,cantaloupe;kharbuja,fruit,none,0,0,,34,0.8,8,0.2,1000,160
+raisins,raisin;kishmish;sultanas,fruit,none,0,0,,299,3.1,79,0.5,0.5,145
+milk,doodh;whole milk;full cream milk;toned milk,dairy,dairy,0,0,dairy,61,3.2,4.8,3.3,240,244
+almond milk,badam milk base,dairy_alt,none,0,0,nuts,17,0.6,0.3,1.5,240,240
+yogurt,curd;dahi;plain yogurt;greek yogurt;hung curd;thick curd;plain curd,dairy,dairy,0,0,dairy,61,3.5,4.7,3.3,245,245
+buttermilk,chaas;chhaas;mattha,dairy,dairy,0,0,dairy,40,3.3,4.8,0.9,240,245
+paneer,cottage cheese;indian cottage cheese;paneer cubes,dairy,dairy,0,0,dairy,265,18,1.2,20.8,15,225
+butter,makhan;salted butter;unsalted butter,dairy,dairy,0,0,dairy,717,0.9,0.1,81,14,227
+ghee,clarified butter;desi ghee,dairy,dairy,0,0,dairy,900,0,0,100,13,205
+cream,fresh cream;malai;heavy cream;cooking cream;whipping cream,dairy,dairy,0,0,dairy,340,2.8,2.7,36,15,238
+sour cream,soured cream,dairy,dairy,0,0,dairy,198,2.4,4.6,19,15,230
+cream cheese,cream cheese spread,dairy,dairy,0,0,dairy,342,6,4,34,15,232
+cheese,cheddar;cheddar cheese;processed cheese;cheese slice;cheese slices;grated cheese;cheese cubes;cheese spread;cheddar slices,dairy,dairy,0,0,dairy,403,25,1.3,33,20,113
+mozzarella,mozzarella cheese;pizza cheese,dairy,dairy,0,0,dairy,280,28,3.1,17,20,112
+parmesan,parmesan cheese;parmigiano,dairy,dairy,0,0,dairy,431,38,4.1,29,5,100
+feta,feta cheese,dairy,dairy,0,0,dairy,264,14,4,21,20,150
+condensed milk,sweetened condensed milk;milkmaid,dairy,dairy,0,0,dairy,321,7.9,54,8.7,20,306
+ice cream,vanilla ice cream;ice cream scoop,dairy,dairy,0,0,dairy,207,3.5,24,11,66,132
+khoa,mawa;khoya,dairy,dairy,0,0,dairy,421,20,25,26,20,200
+egg,eggs;anda;egg whites;boiled egg;boiled eggs;egg yolks;egg yolk;egg white,egg,egg,0,0,egg,143,12.6,0.7,9.5,50,243
+chicken,chicken breast;boneless chicken;chicken thigh;chicken thighs;chicken pieces;chicken mince;chicken keema;shredded chicken;chicken legs;chicken drumsticks;chicken wings;chicken mince keema;chicken strips;boneless chicken thighs,meat,meat,0,0,,165,31,0,3.6,150,140
+mutton,lamb;goat meat;mutton pieces;mutton mince;keema;lamb mince;minced lamb;minced meat;mutton keema,meat,meat,0,0,,294,25,0,21,150,140
+fish,fish fillet;fish fillets;basa;surmai;pomfret;rawas;fish pieces;white fish;salmon;salmon fillet;fish steaks,seafood,fish,0,0,seafood,128,26,0,2.6,150,140
+prawns,prawn;shrimp;shrimps;jhinga,seafood,fish,0,0,seafood;shellfish,99,24,0.2,0.3,12,145
+tuna,canned tuna;tuna chunks,seafood,fish,0,0,seafood,116,26,0,0.8,150,140
+chicken stock,chicken broth,sauce,meat,0,0,,15,2,1,0.5,240,240
+vegetable stock,veg stock;vegetable broth,sauce,none,1,0,,5,0.2,1,0.1,240,240
+fish sauce,nam pla,sauce,fish,0,0,seafood,35,5,3.6,0,18,288
+honey,shahad,sweetener,honey,0,0,,304,0.3,82,0,21,340
+rice,basmati rice;chawal;white rice;raw rice;sona masoori rice;arborio rice;jasmine rice;sticky rice;short grain rice;brown rice;idli rice,grain,none,0,0,,365,7,80,0.7,185,185
+cooked rice,leftover rice;steamed rice;boiled rice;day-old rice;cooked basmati rice,grain,none,0,0,,130,2.7,28,0.3,158,158
+wheat flour,atta;whole wheat flour;chapati flour,grain,none,0,0,gluten,340,13,72,2.5,120,120
+all-purpose flour,maida;plain flour;flour;refined flour,grain,none,0,0,gluten,364,10,76,1,125,125
+besan,gram flour;chickpea flour;chana flour;sattu;roasted gram flour,legume,none,0,0,,387,22,58,6.7,92,92
+semolina,rava;sooji;suji;bombay rava,grain,none,0,0,gluten,360,12.7,73,1,167,167
+poha,flattened rice;beaten rice;thick poha;aval,grain,none,0,0,,346,6.6,77,1.2,80,80
+oats,rolled oats;quick oats;instant oats,grain,none,0,0,,389,16.9,66,6.9,81,81
+bread,bread slices;bread slice;white bread;brown bread;whole wheat bread;sourdough;baguette;toast;pizza bread;garlic bread loaf;multigrain bread,grain,none,0,0,gluten,265,9,49,3.2,28,45
+pasta,penne;spaghetti;macaroni;fusilli;penne pasta;linguine;farfalle;lasagne sheets;lasagna sheets;pasta sheets;ravioli,grain,none,0,0,gluten,371,13,75,1.5,1,100
+noodles,hakka noodles;instant noodles;wheat noodles,grain,none,0,0,gluten,371,13,75,1.5,75,100
+rice noodles,flat rice noodles;rice vermicelli,grain,none,0,0,,364,6,80,0.6,75,100
+tortilla,tortillas;flour tortilla;flour tortillas;corn tortilla;corn tortillas;wraps;wrap;roti wraps;taco shells;tostada shells,grain,none,0,0,gluten,312,8,52,8,45,90
+pita,pita bread;pitta;pita breads,grain,none,0,0,gluten,275,9,56,1.2,60,60
+bun,buns;pav;burger bun;burger buns;dinner rolls;ladi pav,grain,none,0,0,gluten,279,9,50,4.3,45,60
+vermicelli,seviyan;semiya;sevai,grain,none,0,0,gluten,360,12,75,1.5,1,70
+quinoa,white quinoa,grain,none,0,0,,368,14,64,6,1,170
+couscous,bulgur;bulgur wheat;dalia;broken wheat,grain,none,0,0,gluten,376,12.8,77,0.6,1,173
+cornflour,corn starch;cornstarch;corn flour,grain,none,0,0,,381,0.3,91,0.1,8,128
+breadcrumbs,bread crumbs;panko,grain,none,0,0,gluten,395,13,72,5.3,1,108
+puffed rice,murmura;kurmura;mamra,grain,none,0,0,,402,6.3,90,0.5,1,14
+dosa batter,idli batter;idli dosa batter,grain,none,0,0,,140,4,28,0.6,250,250
+sabudana,sago;tapioca pearls,grain,none,0,0,,358,0.2,89,0,1,152
+rice flour,chawal ka atta,grain,none,0,0,,366,6,80,1.4,158,158
+chickpeas,chana;kabuli chana;garbanzo beans;boiled chickpeas;canned chickpeas;chole,legume,none,0,0,,164,8.9,27,2.6,1,164
+kidney beans,rajma;red kidney beans;boiled rajma,legume,none,0,0,,127,8.7,23,0.5,1,177
+black beans,canned black beans;boiled black beans,legume,none,0,0,,132,8.9,24,0.5,1,172
+baked beans,canned baked beans,legume,none,0,0,,94,4.8,21,0.4,1,254
+toor dal,arhar dal;tuvar dal;pigeon peas;toovar dal,legume,none,0,0,,343,22,63,1.5,1,200
+moong dal,yellow moong dal;split moong;mung dal;moong dal yellow,legume,none,0,0,,347,24,63,1.2,1,207
+masoor dal,red lentils;red lentil;lentils;masoor,legume,none,0,0,,352,25,63,1.1,1,192
+urad dal,black gram;white urad dal;urad,legume,none,0,0,,341,25,59,1.6,1,200
+chana dal,bengal gram;split chickpeas,legume,none,0,0,,360,20,60,5,1,200
+whole moong,green moong;whole green gram;mung beans,legume,none,0,0,,347,24,63,1.2,1,207
+tofu,bean curd;firm tofu;silken tofu;tofu cubes,legume,none,0,0,soy,76,8,1.9,4.8,300,248
+soy chunks,soya chunks;nutrela;soya,legume,none,0,0,soy,345,52,33,0.5,1,50
+peanuts,peanut;groundnuts;moongphali;roasted peanuts,nut_seed,none,0,0,peanut,567,26,16,49,0.5,146
+peanut butter,peanut spread,nut_seed,none,0,0,peanut,588,25,20,50,16,256
+hummus,hommus,legume,none,1,0,sesame,166,7.9,14,9.6,15,246
+tahini,sesame paste,nut_seed,none,0,0,sesame,595,17,21,54,15,240
+cashews,cashew;kaju;cashew nuts;cashew paste,nut_seed,none,0,0,nuts,553,18,30,44,1.5,137
+almonds,almond;badam;sliced almonds;almond flakes,nut_seed,none,0,0,nuts,579,21,22,50,1.2,143
+walnuts,walnut;akhrot,nut_seed,none,0,0,nuts,654,15,14,65,4,117
+pistachios,pistachio;pista,nut_seed,none,0,0,nuts,560,20,28,45,0.7,123
+chia seeds,chia;sabja;sabja seeds;basil seeds,nut_seed,none,0,0,,486,17,42,31,1,192
+sesame seeds,til;white sesame;sesame,nut_seed,none,0,0,sesame,573,18,23,50,1,144
+flax seeds,flaxseed;alsi;flaxseeds,nut_seed,none,0,0,,534,18,29,42,1,168
+salt,namak;sea salt;table salt,spice,none,0,1,,0,0,0,0,6,288
+black pepper,pepper;kali mirch;pepper powder;black pepper powder;crushed pepper;peppercorns;white pepper;white pepper powder;black peppercorns,spice,none,0,1,,251,10,64,3.3,2.3,110
+turmeric,haldi;turmeric powder;haldi powder,spice,none,0,1,,312,9.7,67,3.3,3,144
+red chilli powder,chilli powder;lal mirch;kashmiri chilli powder;kashmiri red chilli powder;red chili powder;lal mirch powder,spice,none,0,1,,282,13,50,14,2.7,130
+cumin,jeera;cumin seeds;cumin powder;roasted cumin powder;jeera powder;bhuna jeera,spice,none,0,1,,375,18,44,22,2.1,100
+coriander powder,dhania powder;ground coriander;coriander seeds,spice,none,0,1,,298,12,55,18,2,96
+garam masala,garam masala powder;biryani masala;kitchen king masala;tandoori masala;tikka masala,spice,none,0,1,,379,14,50,15,2,96
+mustard seeds,rai;sarson;mohri,spice,none,0,1,,508,26,28,36,3.3,160
+asafoetida,hing,spice,none,0,0,,297,4,68,1,0.3,100
+cardamom,elaichi;green cardamom;cardamom powder;elaichi powder,spice,none,0,0,,311,11,68,6.7,0.2,96
+cinnamon,dalchini;cinnamon stick;cinnamon powder,spice,none,0,0,,247,4,81,1.2,3,125
+cloves,clove;laung,spice,none,0,0,,274,6,66,13,0.1,100
+bay leaf,bay leaves;tej patta,spice,none,0,0,,313,7.6,75,8.4,0.2,10
+fennel seeds,saunf;fennel;fennel powder;saunf powder,spice,none,0,0,,345,16,52,15,1,96
+carom seeds,ajwain;ajwain seeds,spice,none,0,0,,305,16,43,25,1,120
+kasuri methi,dried fenugreek leaves;dry methi leaves,herb,none,0,0,,323,23,58,6,1,48
+chaat masala,chat masala,spice,none,0,0,,250,10,50,2,2,96
+pav bhaji masala,pav bhaji spice mix,spice,none,0,0,,300,12,50,10,2,96
+sambar powder,sambar masala,spice,none,0,0,,320,15,50,10,2,96
+saffron,kesar;saffron strands,spice,none,0,0,,310,11,65,6,0.05,20
+oregano,dried oregano;italian herbs;mixed herbs;italian seasoning;dried thyme;thyme;rosemary;dried herbs,herb,none,0,0,,265,9,69,4.3,1,48
+chilli flakes,red chilli flakes;chili flakes;crushed red pepper,spice,none,0,0,,318,12,57,17,1,86
+paprika,smoked paprika,spice,none,0,0,,282,14,54,13,2.3,110
+black salt,kala namak,spice,none,0,0,,0,0,0,0,6,288
+dry ginger powder,sonth;saunth;ginger powder,spice,none,0,0,,335,9,72,4.2,2,96
+vanilla,vanilla essence;vanilla extract,other,none,0,0,,288,0,13,0,4,200
+cocoa powder,cocoa;unsweetened cocoa powder,other,none,0,0,,228,20,58,14,5.4,86
+coffee,instant coffee;coffee powder;filter coffee powder;coffee decoction;espresso,other,none,0,0,,353,12,75,0.5,2,96
+tea,tea leaves;chai patti;black tea;tea bags;tea bag;thai tea leaves;green tea;kahwa tea;kashmiri green tea,other,none,0,0,,1,0,0.3,0,2,96
+soy sauce,soya sauce;light soy sauce;dark soy sauce,sauce,none,0,0,soy;gluten,53,8,4.9,0.6,16,256
+vinegar,white vinegar;apple cider vinegar;rice vinegar;red wine vinegar,sauce,none,0,0,,18,0,0,0,15,240
+ketchup,tomato ketchup;tomato sauce,sauce,none,1,0,,112,1.7,26,0.4,17,272
+chilli sauce,red chilli sauce;green chilli sauce;sriracha;hot sauce;chili sauce;chilli garlic sauce,sauce,none,0,0,,93,1.9,19,0.9,17,272
+schezwan sauce,szechuan sauce;schezwan chutney,sauce,none,1,0,,150,2,15,9,16,256
+tomato puree,tomato paste;crushed tomatoes;canned tomatoes;passata,sauce,none,0,0,,38,1.7,9,0.2,15,250
+mayonnaise,mayo;egg mayonnaise,sauce,egg,0,0,egg,680,1,0.6,75,14,220
+eggless mayonnaise,veg mayonnaise;eggless mayo;veg mayo,sauce,dairy,0,0,dairy,300,1,10,28,14,220
+pesto,basil pesto,sauce,dairy,0,0,dairy;nuts,418,5,6,42,15,240
+salsa,tomato salsa;salsa sauce,sauce,none,1,0,,36,1.5,7,0.2,15,260
+tamarind,imli;tamarind pulp;tamarind paste,sauce,none,0,0,,239,2.8,62,0.6,15,240
+green chutney,mint chutney;hari chutney;coriander chutney,sauce,none,0,0,,50,2,8,1,15,240
+tamarind chutney,imli chutney;sweet chutney;meethi chutney,sauce,none,0,0,,180,1,45,0.2,15,240
+thai curry paste,red curry paste;green curry paste;vegetarian thai curry paste;yellow curry paste;panang curry paste;massaman curry paste,sauce,none,1,0,,100,2,12,5,16,256
+sev,nylon sev;bhujia;aloo bhujia;farsan;mixture;chivda,other,none,0,0,,550,15,45,35,1,50
+papdi,papdi puris;flat puris,grain,none,0,0,gluten,480,8,60,22,5,40
+puri shells,pani puri shells;golgappa;gol gappa,grain,none,0,0,gluten,480,8,60,22,3,40
+jaggery,gur;gud;grated jaggery;jaggery powder,sweetener,none,0,0,,383,0.4,98,0.1,13,200
+sugar,white sugar;caster sugar;brown sugar;powdered sugar;icing sugar;granulated sugar,sweetener,none,0,1,,387,0,100,0,4,200
+maple syrup,maple,sweetener,none,0,0,,260,0,67,0,20,320
+rose syrup,rooh afza;rose sharbat;rose water;gulkand,sweetener,none,0,0,,250,0,62,0,20,320
+coconut milk,coconut cream;thick coconut milk,dairy_alt,none,0,0,,230,2.3,6,24,240,240
+coconut water,tender coconut water;nariyal pani,beverage_base,none,0,0,,19,0.7,3.7,0.2,240,240
+chocolate,dark chocolate;chocolate chips;milk chocolate;chocolate chunks,other,dairy,0,0,dairy,546,4.9,61,31,10,170
+biscuits,marie biscuits;cookies;digestive biscuits;biscuit,other,dairy,0,0,dairy;gluten,440,7,75,13,7,90
+cornflakes,corn flakes,grain,none,0,0,,357,7.5,84,0.4,1,28
+granola,muesli,grain,none,0,0,nuts,471,10,64,20,1,122
+spring roll sheets,spring roll wrappers;wonton wrappers;momo wrappers,grain,none,0,0,gluten,290,8,60,1.5,20,60
+pizza base,pizza dough;readymade pizza base,grain,none,0,0,gluten,270,9,50,3.5,150,150
+tortilla chips,nachos chips;nacho chips;nachos,grain,none,0,0,,489,7,64,23,1,28
+baking powder,,other,none,0,0,,53,0,28,0,4.6,220
+baking soda,eno;fruit salt;cooking soda;soda bicarbonate,other,none,0,0,,0,0,0,0,4.6,220
+water,warm water;cold water;hot water,other,none,0,1,,0,0,0,0,240,240
+ice,ice cubes;crushed ice,other,none,0,1,,0,0,0,0,25,240
+oil,vegetable oil;cooking oil;sunflower oil;refined oil;mustard oil;olive oil;extra virgin olive oil;sesame oil;groundnut oil;coconut oil,oil,none,0,1,,884,0,0,100,13.5,216
+soda water,soda;sparkling water;club soda;chilled soda,beverage_base,none,0,0,,0,0,0,0,240,240
+boondi,plain boondi;khara boondi,other,none,0,0,,500,10,50,30,1,50
+melon seeds,magaz;char magaz,nut_seed,none,0,0,,557,28,15,47,1,140
+mixed vegetables,mixed veggies;frozen mixed vegetables;mixed veg,vegetable,none,1,0,,65,3,13,0.5,1,135
+fenugreek seeds,methi seeds;methi dana,spice,none,0,0,,323,23,58,6.4,1,180
+amchur,amchoor;dry mango powder;mango powder,spice,none,0,0,,330,2,80,2,1,96
+mustard greens,sarson ka saag;sarson leaves;mustard leaves;sarson saag,vegetable,none,0,0,,27,2.9,4.7,0.4,10,56
+maize flour,makki ka atta;makki atta;makki flour;cornmeal,grain,none,0,0,,361,6.9,77,3.9,1,120
+poppy seeds,khus khus;khaskhas;posto,nut_seed,none,0,0,,525,18,28,42,1,140
+black chickpeas,kala chana;black chana;brown chickpeas;boiled kala chana,legume,none,0,0,,164,8.9,27,2.6,1,164
+black-eyed peas,lobia;chawli;cowpeas;black eyed peas,legume,none,0,0,,116,7.7,21,0.5,1,172
+ragi flour,finger millet flour;nachni flour;nachni;ragi,grain,none,0,0,,336,7.3,72,1.3,1,120
+jowar flour,sorghum flour;jowar,grain,none,0,0,,329,10.6,72,3.5,1,120
+kokum,kokum petals;amsul;dried kokum,fruit,none,0,0,,60,1,14,0.5,2,60
+papad,appalam;poppadom;papadum,legume,none,0,0,,371,25,60,3,12,40
+baby corn,baby corns;baby corn cobs,vegetable,none,0,0,,26,1.9,5.2,0.2,10,100
+drumstick,drumsticks;moringa pods;shevga;sahjan,vegetable,none,0,0,,37,2.1,8.5,0.2,60,100
+raw banana,plantain;kacha kela;green banana;raw bananas,vegetable,none,1,0,,122,1.3,32,0.4,150,150
+mustard sauce,mustard;dijon mustard;kasundi;mustard paste,sauce,none,0,0,,66,4,5,4,5,250
+nutmeg,jaiphal;nutmeg powder,spice,none,0,0,,525,6,49,36,7,100
+star anise,chakra phool;star anise pod,spice,none,0,0,,337,18,50,16,1,60
+custard powder,vanilla custard powder,other,none,0,0,,350,0.5,88,0.2,8,128
+milk powder,dairy whitener;powdered milk,dairy,dairy,0,0,dairy,496,26,38,27,8,128
