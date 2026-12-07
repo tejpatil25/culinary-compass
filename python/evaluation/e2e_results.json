@@ -1,0 +1,1087 @@
+{
+  "checks": [
+    {
+      "name": "360: intro removed after animation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 find: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 find: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: offline copy explains photo scan needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: + in the bar opens a Camera/Gallery menu from the keyboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: offline copy disables the photo options and says why",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: arrow keys move in the menu; Escape closes it and returns focus to +",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: typo 'tomatoe' becomes chip 'tomato'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: correction is announced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: autocomplete offers capsicum -> bell pepper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: keyboard pick from autocomplete adds chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 find with chips: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 find with chips: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: use-soon toggle marks a chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: five result cards",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "360: match ring animated to a value",
+      "ok": true,
+      "detail": "77%"
+    },
+    {
+      "name": "360 results: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 results: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: card flips to missing ingredients",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: back face no longer inert after flip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: serving scaler changes quantities",
+      "ok": true,
+      "detail": "200g -> 400g"
+    },
+    {
+      "name": "360: nutrition marked as estimate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: kitchen helper on the offline copy explains it needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 recipe: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 recipe: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: cook mode opens as a dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: arrow key advances step",
+      "ok": true,
+      "detail": "Step 2 of 5"
+    },
+    {
+      "name": "360: step timer counts down",
+      "ok": true,
+      "detail": "10:00 -> 9:59"
+    },
+    {
+      "name": "360 cook mode: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 cook mode: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: Esc leaves cook mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: cookbook export has the note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: cookbook empty after clearing storage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: cookbook import restores recipe and note",
+      "ok": true,
+      "detail": "Imported: 1 new, 0 notes updated"
+    },
+    {
+      "name": "360 cookbook: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 cookbook: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: shopping list has items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: copy button copies the list",
+      "ok": true,
+      "detail": "Copied. Paste it anywhere."
+    },
+    {
+      "name": "360 list: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 list: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 settings: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 settings: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: settings have no API key field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: dark theme applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 about: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 about: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360: About has only 'Why it exists' and 'Credits'",
+      "ok": true,
+      "detail": "['Why it exists', 'Credits']"
+    },
+    {
+      "name": "360: About title and text are centred",
+      "ok": true,
+      "detail": "{'headings': ['Why it exists', 'Credits'], 'align': 'center', 'offset': 0, 'credits': 'Tejal Patil\\nDivya Kulkarni'}"
+    },
+    {
+      "name": "360: Credits list only the two names",
+      "ok": true,
+      "detail": "Tejal Patil\nDivya Kulkarni"
+    },
+    {
+      "name": "360: no-match shows notice and five fallbacks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: intro removed after animation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768 find: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 find: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: offline copy explains photo scan needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: + in the bar opens a Camera/Gallery menu from the keyboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: offline copy disables the photo options and says why",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: arrow keys move in the menu; Escape closes it and returns focus to +",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: typo 'tomatoe' becomes chip 'tomato'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: correction is announced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: autocomplete offers capsicum -> bell pepper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: keyboard pick from autocomplete adds chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768 find with chips: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 find with chips: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: use-soon toggle marks a chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: five result cards",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "768: match ring animated to a value",
+      "ok": true,
+      "detail": "77%"
+    },
+    {
+      "name": "768 results: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 results: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: card flips to missing ingredients",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: back face no longer inert after flip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: serving scaler changes quantities",
+      "ok": true,
+      "detail": "200g -> 400g"
+    },
+    {
+      "name": "768: nutrition marked as estimate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: kitchen helper on the offline copy explains it needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768 recipe: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 recipe: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: cook mode opens as a dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: arrow key advances step",
+      "ok": true,
+      "detail": "Step 2 of 5"
+    },
+    {
+      "name": "768: step timer counts down",
+      "ok": true,
+      "detail": "10:00 -> 9:59"
+    },
+    {
+      "name": "768 cook mode: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 cook mode: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: Esc leaves cook mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: cookbook export has the note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: cookbook empty after clearing storage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: cookbook import restores recipe and note",
+      "ok": true,
+      "detail": "Imported: 1 new, 0 notes updated"
+    },
+    {
+      "name": "768 cookbook: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 cookbook: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: shopping list has items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: copy button copies the list",
+      "ok": true,
+      "detail": "Copied. Paste it anywhere."
+    },
+    {
+      "name": "768 list: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 list: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768 settings: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 settings: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: settings have no API key field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: dark theme applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768 about: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "768 about: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "768: About has only 'Why it exists' and 'Credits'",
+      "ok": true,
+      "detail": "['Why it exists', 'Credits']"
+    },
+    {
+      "name": "768: About title and text are centred",
+      "ok": true,
+      "detail": "{'headings': ['Why it exists', 'Credits'], 'align': 'center', 'offset': 0, 'credits': 'Tejal Patil\\nDivya Kulkarni'}"
+    },
+    {
+      "name": "768: Credits list only the two names",
+      "ok": true,
+      "detail": "Tejal Patil\nDivya Kulkarni"
+    },
+    {
+      "name": "768: no-match shows notice and five fallbacks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "intro: compass overlay shows on open",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: intro removed after animation",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 find: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 find: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: offline copy explains photo scan needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: + in the bar opens a Camera/Gallery menu from the keyboard",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: offline copy disables the photo options and says why",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: arrow keys move in the menu; Escape closes it and returns focus to +",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: typo 'tomatoe' becomes chip 'tomato'",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: correction is announced",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: autocomplete offers capsicum -> bell pepper",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: keyboard pick from autocomplete adds chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 find with chips: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 find with chips: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: use-soon toggle marks a chip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: five result cards",
+      "ok": true,
+      "detail": "5"
+    },
+    {
+      "name": "1280: match ring animated to a value",
+      "ok": true,
+      "detail": "77%"
+    },
+    {
+      "name": "1280 results: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 results: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: card flips to missing ingredients",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: back face no longer inert after flip",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: serving scaler changes quantities",
+      "ok": true,
+      "detail": "200g -> 400g"
+    },
+    {
+      "name": "1280: nutrition marked as estimate",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: kitchen helper on the offline copy explains it needs the website",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 recipe: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 recipe: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: cook mode opens as a dialog",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: arrow key advances step",
+      "ok": true,
+      "detail": "Step 2 of 5"
+    },
+    {
+      "name": "1280: step timer counts down",
+      "ok": true,
+      "detail": "10:00 -> 9:59"
+    },
+    {
+      "name": "1280 cook mode: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 cook mode: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: Esc leaves cook mode",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: cookbook export has the note",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: cookbook empty after clearing storage",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: cookbook import restores recipe and note",
+      "ok": true,
+      "detail": "Imported: 1 new, 0 notes updated"
+    },
+    {
+      "name": "1280 cookbook: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 cookbook: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: shopping list has items",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: copy button copies the list",
+      "ok": true,
+      "detail": "Copied. Paste it anywhere."
+    },
+    {
+      "name": "1280 list: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 list: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 settings: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 settings: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: settings have no API key field",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: dark theme applies",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 about: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 about: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280: About has only 'Why it exists' and 'Credits'",
+      "ok": true,
+      "detail": "['Why it exists', 'Credits']"
+    },
+    {
+      "name": "1280: About title and text are centred",
+      "ok": true,
+      "detail": "{'headings': ['Why it exists', 'Credits'], 'align': 'center', 'offset': 0, 'credits': 'Tejal Patil\\nDivya Kulkarni'}"
+    },
+    {
+      "name": "1280: Credits list only the two names",
+      "ok": true,
+      "detail": "Tejal Patil\nDivya Kulkarni"
+    },
+    {
+      "name": "1280: no-match shows notice and five fallbacks",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty cookbook is illustrated with one action",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "empty shopping list is illustrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "results without ingredients is illustrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "unknown recipe is illustrated",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Find with empty pantry explains what to do",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "reduced motion skips the intro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "first Tab reaches the skip link",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "visible focus ring on the first 25 tab stops",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "every input has a label",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "reduced motion shows results immediately",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: local server starts",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: /api/ai reports ready",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: web manifest and icons linked",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: service worker is active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: + menu offers Camera and Gallery, with no key needed",
+      "ok": true,
+      "detail": "['Camera', 'Gallery']"
+    },
+    {
+      "name": "website: Camera asks for permission and shows the live preview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: page behind the camera is inert",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: camera takes several photos",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: a photo can be removed before using them",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: camera closes, releases the page and returns focus to +",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: camera photos appear in the ingredient bar while they are read",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: photos become cleaned ingredient chips",
+      "ok": true,
+      "detail": "['tomato', 'onion', 'paneer']"
+    },
+    {
+      "name": "website: scan message names the corrected ingredients",
+      "ok": true,
+      "detail": "From your 2 photos: added tomato, onion and paneer. Remove anything that's wrong."
+    },
+    {
+      "name": "website: Gemini key used only on the server",
+      "ok": true,
+      "detail": "/v1beta/models/gemini-flash-latest:generateContent"
+    },
+    {
+      "name": "website: Gallery adds several photos at once",
+      "ok": true,
+      "detail": "['tomato', 'onion', 'paneer']"
+    },
+    {
+      "name": "website: repeated ingredients are not added twice",
+      "ok": true,
+      "detail": "Your photos show tomato, onion and paneer, already on your list."
+    },
+    {
+      "name": "website: removing a photo keeps ingredients other photos still show",
+      "ok": true,
+      "detail": "['tomato', 'onion', 'paneer', 'rice']"
+    },
+    {
+      "name": "website: removing the last photo removes its ingredients, not typed ones",
+      "ok": true,
+      "detail": "Removed the photo and tomato, onion and paneer, which only that photo showed."
+    },
+    {
+      "name": "website: at most 8 photos at a time, with a note",
+      "ok": true,
+      "detail": "From your 8 photos: added tomato, onion and paneer. Remove anything that's wrong. Only 8 photos fit at one time, so 1 photo was left out."
+    },
+    {
+      "name": "website: a full bar says so instead of opening the camera",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: Clear removes photos too",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: Find recipes waits for photos still being read",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: a blocked camera explains how to allow it and offers the gallery",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: Escape closes the camera",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: kitchen helper shows the answer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: a site without the key explains politely",
+      "ok": true,
+      "detail": "Photo scan isn't available on this copy of the site. Type your ingredients instead."
+    },
+    {
+      "name": "website: a photo that failed can be retried",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "1280 website with photos: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "1280 website with photos: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 website + menu: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 website + menu: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 website camera: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 website camera: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 website with photos: no horizontal overflow",
+      "ok": true,
+      "detail": "overflow 0px"
+    },
+    {
+      "name": "360 website with photos: touch targets >= 44px",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "360 website: three photo chips fit on one row",
+      "ok": true,
+      "detail": "1"
+    },
+    {
+      "name": "website: unknown paths show the 404 page",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "website: works offline after the first visit",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "median browser latency under 50 ms",
+      "ok": true,
+      "detail": "0.20 ms"
+    },
+    {
+      "name": "http.server: app loads and returns five results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no console errors, page errors or unhandled rejections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no network requests outside the page's own site",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "errors": [],
+  "requests": [],
+  "screenshots": [
+    "360-01-find.png",
+    "360-03-results.png",
+    "360-04-card-back.png",
+    "360-05-recipe.png",
+    "360-06-cook-mode.png",
+    "360-07-cookbook.png",
+    "360-08-shopping-list.png",
+    "360-09-settings.png",
+    "360-10-results-dark.png",
+    "360-11-about.png",
+    "360-12-no-match.png",
+    "768-01-find.png",
+    "768-03-results.png",
+    "768-04-card-back.png",
+    "768-05-recipe.png",
+    "768-06-cook-mode.png",
+    "768-07-cookbook.png",
+    "768-08-shopping-list.png",
+    "768-09-settings.png",
+    "768-10-results-dark.png",
+    "768-11-about.png",
+    "768-12-no-match.png",
+    "1280-00-intro.png",
+    "1280-01-find.png",
+    "1280-02-autocomplete.png",
+    "1280-03-results.png",
+    "1280-04-card-back.png",
+    "1280-05-recipe.png",
+    "1280-06-cook-mode.png",
+    "1280-07-cookbook.png",
+    "1280-08-shopping-list.png",
+    "1280-09-settings.png",
+    "1280-10-results-dark.png",
+    "1280-11-about.png",
+    "1280-12-no-match.png",
+    "768-13-empty-cookbook.png",
+    "1280-14-website-add-menu.png",
+    "1280-16-website-camera.png",
+    "1280-15-website-photo-scan.png",
+    "360-16-website-add-menu.png",
+    "360-17-website-camera.png",
+    "360-18-website-photo-chips.png"
+  ],
+  "latency_ms": {
+    "median_all": 0.2,
+    "p95": 2.94,
+    "per_pantry_median": {
+      "veg_dinner": 0.21,
+      "vegan": 0.195,
+      "short": 0.125,
+      "nomatch": 3.015,
+      "typos": 1.62,
+      "party": 0.21,
+      "smoothie": 0.065,
+      "leftover": 0.13,
+      "jain": 0.055,
+      "festive": 0.21
+    },
+    "batches": 150,
+    "calls_per_batch": 20
+  },
+  "summary": {
+    "passed": 203,
+    "total": 203
+  }
+}

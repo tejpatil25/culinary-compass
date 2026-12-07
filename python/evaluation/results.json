@@ -1,0 +1,298 @@
+{
+  "per_pantry": [
+    {
+      "pantry": "veg_dinner",
+      "name": "Quick vegetarian dinner",
+      "status": "ok",
+      "relevant_in_catalogue": 4,
+      "precision@5": 0.6,
+      "ideal_precision@5": 0.8,
+      "coverage@5": 1.0,
+      "ils@5": 0.3971590473459733,
+      "top5": [
+        "Paneer Capsicum Tawa Fry",
+        "Palak Raita",
+        "Spinach Paneer Wrap",
+        "Capsicum Raita",
+        "Quick Palak Paneer"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "vegan",
+      "name": "Vegan pantry",
+      "status": "ok",
+      "relevant_in_catalogue": 12,
+      "precision@5": 0.6,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.19193188357181287,
+      "top5": [
+        "Tofu Bhurji",
+        "Chickpea Spinach Stew",
+        "Chana Masala",
+        "Aloo Palak",
+        "Carrot Ginger Soup"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "short",
+      "name": "Very short pantry (just eggs)",
+      "status": "ok",
+      "relevant_in_catalogue": 0,
+      "precision@5": null,
+      "ideal_precision@5": null,
+      "coverage@5": 1.0,
+      "ils@5": 0.3962356632568297,
+      "top5": [
+        "Egg Bhurji",
+        "Thai Omelette",
+        "Scrambled Eggs on Toast",
+        "Cheese Omelette",
+        "Turkish Eggs Cilbir"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "nomatch",
+      "name": "No-match pantry",
+      "status": "no_match",
+      "relevant_in_catalogue": 0,
+      "precision@5": null,
+      "ideal_precision@5": null,
+      "coverage@5": null,
+      "ils@5": 0.09145719681079642,
+      "top5": [
+        "Ayran",
+        "Begun Bhaja",
+        "Spiced Buttermilk Cooler",
+        "Palak Raita",
+        "Capsicum Raita"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "typos",
+      "name": "Pantry with typos",
+      "status": "ok",
+      "relevant_in_catalogue": 24,
+      "precision@5": 1.0,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.43165651325768895,
+      "top5": [
+        "Paneer Bhurji with Capsicum",
+        "Capsicum Raita",
+        "Paneer Do Pyaza",
+        "Paneer Capsicum Tawa Fry",
+        "Tofu Bhurji"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "party",
+      "name": "Non-veg party",
+      "status": "ok",
+      "relevant_in_catalogue": 5,
+      "precision@5": 0.6,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.3640235176892688,
+      "top5": [
+        "Chicken Tikka",
+        "Paneer Stuffed Bell Peppers",
+        "Chicken Souvlaki Skewers",
+        "Tandoori Chicken Pizza",
+        "Chicken Kebab Platter"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "smoothie",
+      "name": "Smoothie shelf",
+      "status": "ok",
+      "relevant_in_catalogue": 13,
+      "precision@5": 0.8,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.5610595607981133,
+      "top5": [
+        "Peanut Butter Banana Smoothie",
+        "Oats Banana Breakfast Smoothie",
+        "Coffee Banana Smoothie",
+        "Chocolate Banana Oats Bowl",
+        "Avocado Banana Smoothie"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "leftover",
+      "name": "Leftover rice night (leftover-first on)",
+      "status": "ok",
+      "relevant_in_catalogue": 7,
+      "precision@5": 0.6,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.5410748557507307,
+      "top5": [
+        "Egg Fried Rice",
+        "Thai Omelette",
+        "Schezwan Paneer Fried Rice",
+        "Veg Fried Rice",
+        "Pineapple Fried Rice"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "jain",
+      "name": "Jain evening snack",
+      "status": "ok",
+      "relevant_in_catalogue": 1,
+      "precision@5": 0.2,
+      "ideal_precision@5": 0.2,
+      "coverage@5": 0.8,
+      "ils@5": 0.09389622934499503,
+      "top5": [
+        "Paneer Pakora",
+        "Besan Capsicum Sabzi",
+        "Paneer Capsicum Tawa Fry",
+        "Cabbage Matar",
+        "Pita Pizza"
+      ],
+      "diet_violations": 0
+    },
+    {
+      "pantry": "festive",
+      "name": "Festive sweets, nut allergy",
+      "status": "ok",
+      "relevant_in_catalogue": 5,
+      "precision@5": 1.0,
+      "ideal_precision@5": 1.0,
+      "coverage@5": 1.0,
+      "ils@5": 0.4139990829358184,
+      "top5": [
+        "Coconut Barfi",
+        "Malpua",
+        "Ukadiche Modak",
+        "Til Gud Ladoo",
+        "Coconut Ladoo"
+      ],
+      "diet_violations": 0
+    }
+  ],
+  "ablation": {
+    "TF-IDF only": {
+      "mean_precision@5": 0.55,
+      "mean_coverage@5": 0.9777777777777777,
+      "mean_ils@5": 0.359787212428795,
+      "pantries_scored": 8
+    },
+    "+ occasion bonus": {
+      "mean_precision@5": 0.625,
+      "mean_coverage@5": 0.9777777777777777,
+      "mean_ils@5": 0.34834000444127006,
+      "pantries_scored": 8
+    },
+    "+ coverage (full)": {
+      "mean_precision@5": 0.675,
+      "mean_coverage@5": 0.9777777777777777,
+      "mean_ils@5": 0.34824935507620275,
+      "pantries_scored": 8
+    }
+  },
+  "ablation_steps": [
+    {
+      "from": "TF-IDF only",
+      "to": "+ occasion bonus",
+      "delta_precision@5": 0.07499999999999996,
+      "delta_coverage@5": 0.0
+    },
+    {
+      "from": "+ occasion bonus",
+      "to": "+ coverage (full)",
+      "delta_precision@5": 0.050000000000000044,
+      "delta_coverage@5": 0.0
+    }
+  ],
+  "precision_by_config": {
+    "TF-IDF only": {
+      "veg_dinner": 0.6,
+      "vegan": 0.4,
+      "short": null,
+      "nomatch": null,
+      "typos": 0.6,
+      "party": 0.4,
+      "smoothie": 0.8,
+      "leftover": 0.6,
+      "jain": 0.2,
+      "festive": 0.8
+    },
+    "+ occasion bonus": {
+      "veg_dinner": 0.6,
+      "vegan": 0.4,
+      "short": null,
+      "nomatch": null,
+      "typos": 0.8,
+      "party": 0.6,
+      "smoothie": 0.8,
+      "leftover": 0.6,
+      "jain": 0.2,
+      "festive": 1.0
+    },
+    "+ coverage (full)": {
+      "veg_dinner": 0.6,
+      "vegan": 0.6,
+      "short": null,
+      "nomatch": null,
+      "typos": 1.0,
+      "party": 0.6,
+      "smoothie": 0.8,
+      "leftover": 0.6,
+      "jain": 0.2,
+      "festive": 1.0
+    }
+  },
+  "mmr": {
+    "ils_with_mmr": 0.34824935507620275,
+    "ils_without_mmr": 0.3868150870448632,
+    "precision_without_mmr": 0.65,
+    "lambda_sweep": [
+      {
+        "lambda": 1.0,
+        "mean_precision@5": 0.65,
+        "mean_ils@5": 0.3868150870448632
+      },
+      {
+        "lambda": 0.9,
+        "mean_precision@5": 0.65,
+        "mean_ils@5": 0.368673732494668
+      },
+      {
+        "lambda": 0.75,
+        "mean_precision@5": 0.675,
+        "mean_ils@5": 0.34824935507620275
+      },
+      {
+        "lambda": 0.6,
+        "mean_precision@5": 0.625,
+        "mean_ils@5": 0.28417146838195256
+      },
+      {
+        "lambda": 0.5,
+        "mean_precision@5": 0.47500000000000003,
+        "mean_ils@5": 0.1867953551804405
+      }
+    ]
+  },
+  "summary": {
+    "mean_precision@5": 0.675,
+    "mean_coverage@5": 0.9777777777777777,
+    "catalogue_coverage": 0.08128544423440454,
+    "diet_violation_rate": 0.0,
+    "diet_stress_queries": 50,
+    "diet_stress_violation_rate": 0.0,
+    "python_median_latency_ms": 0.863133000052585,
+    "browser_median_latency_ms": 0.135
+  }
+}

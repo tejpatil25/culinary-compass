@@ -1,0 +1,122 @@
+[
+  {
+    "pantry": "veg_dinner",
+    "status": "ok",
+    "top5": [
+      "r002",
+      "r091",
+      "r296",
+      "r092",
+      "r003"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "vegan",
+    "status": "ok",
+    "top5": [
+      "r036",
+      "r256",
+      "r011",
+      "r037",
+      "r450"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "short",
+    "status": "ok",
+    "top5": [
+      "r052",
+      "r500",
+      "r183",
+      "r483",
+      "r254"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "nomatch",
+    "status": "no_match",
+    "top5": [
+      "r137",
+      "r343",
+      "r158",
+      "r091",
+      "r092"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "typos",
+    "status": "ok",
+    "top5": [
+      "r001",
+      "r092",
+      "r355",
+      "r002",
+      "r036"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "party",
+    "status": "ok",
+    "top5": [
+      "r045",
+      "r004",
+      "r250",
+      "r520",
+      "r518"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "smoothie",
+    "status": "ok",
+    "top5": [
+      "r127",
+      "r128",
+      "r435",
+      "r317",
+      "r432"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "leftover",
+    "status": "ok",
+    "top5": [
+      "r203",
+      "r500",
+      "r311",
+      "r202",
+      "r234"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "jain",
+    "status": "ok",
+    "top5": [
+      "r075",
+      "r034",
+      "r002",
+      "r365",
+      "r266"
+    ],
+    "max_score_diff": 0.0
+  },
+  {
+    "pantry": "festive",
+    "status": "ok",
+    "top5": [
+      "r107",
+      "r413",
+      "r410",
+      "r409",
+      "r100"
+    ],
+    "max_score_diff": 0.0
+  }
+]

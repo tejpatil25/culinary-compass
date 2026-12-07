@@ -1,0 +1,12 @@
+[
+  {"id": "veg_dinner", "name": "Quick vegetarian dinner", "pantry": ["bell peppers", "cottage cheese", "spinach", "yogurt"], "expiring": [], "leftover": false, "diet": "Vegetarian", "occasion": "Quick weekday", "max_time": 30, "method": "simple", "exclude": []},
+  {"id": "vegan", "name": "Vegan pantry", "pantry": ["tofu", "spinach", "chickpeas", "tomato", "onion", "coconut milk"], "expiring": [], "leftover": false, "diet": "Vegan", "occasion": "Healthy", "max_time": 45, "method": null, "exclude": []},
+  {"id": "short", "name": "Very short pantry (just eggs)", "pantry": ["eggs"], "expiring": [], "leftover": false, "diet": "Eggetarian", "occasion": "Breakfast", "max_time": 20, "method": null, "exclude": []},
+  {"id": "nomatch", "name": "No-match pantry", "pantry": ["dragon fruit", "kombucha", "seaweed"], "expiring": [], "leftover": false, "diet": "Vegetarian", "occasion": "Quick weekday", "max_time": 30, "method": null, "exclude": []},
+  {"id": "typos", "name": "Pantry with typos", "pantry": ["tomatoe", "onoin", "paner", "capsicm", "corriander"], "expiring": [], "leftover": false, "diet": "Vegetarian", "occasion": "Quick weekday", "max_time": 40, "method": null, "exclude": []},
+  {"id": "party", "name": "Non-veg party", "pantry": ["chicken", "onion", "capsicum", "curd", "garlic"], "expiring": [], "leftover": false, "diet": "Non-vegetarian", "occasion": "Party", "max_time": 60, "method": null, "exclude": []},
+  {"id": "smoothie", "name": "Smoothie shelf", "pantry": ["banana", "milk", "oats", "peanut butter", "honey"], "expiring": [], "leftover": false, "diet": "Vegetarian", "occasion": "Smoothies and drinks", "max_time": 15, "method": null, "exclude": []},
+  {"id": "leftover", "name": "Leftover rice night (leftover-first on)", "pantry": ["cooked rice", "egg", "spring onion", "carrot", "soy sauce"], "expiring": ["cooked rice"], "leftover": true, "diet": "Eggetarian", "occasion": "Quick weekday", "max_time": 30, "method": null, "exclude": []},
+  {"id": "jain", "name": "Jain evening snack", "pantry": ["paneer", "tomato", "bell pepper", "cabbage", "besan"], "expiring": [], "leftover": false, "diet": "Jain", "occasion": "Evening snacks", "max_time": 40, "method": null, "exclude": []},
+  {"id": "festive", "name": "Festive sweets, nut allergy", "pantry": ["milk", "semolina", "ghee", "cardamom", "coconut", "jaggery"], "expiring": [], "leftover": false, "diet": "Vegetarian", "occasion": "Festive", "max_time": 60, "method": null, "exclude": ["nuts"]}
+]

@@ -1,0 +1,316 @@
+{
+  "raw_rows": 529,
+  "recipes": 529,
+  "duplicates_dropped": [],
+  "label_changes": [
+    [
+      "diet: 'vegan' -> Vegan",
+      210
+    ],
+    [
+      "diet: 'veg' -> Vegetarian",
+      209
+    ],
+    [
+      "course: 'Main Course' -> Main",
+      174
+    ],
+    [
+      "diet: 'non veg' -> Non-vegetarian",
+      35
+    ],
+    [
+      "diet: 'non-veg' -> Non-vegetarian",
+      29
+    ],
+    [
+      "cuisine: 'Indo-Chinese' -> Chinese",
+      20
+    ],
+    [
+      "course: 'main' -> Main",
+      15
+    ],
+    [
+      "diet: 'egg' -> Eggetarian",
+      13
+    ],
+    [
+      "diet: 'eggetarian' -> Eggetarian",
+      12
+    ],
+    [
+      "course: 'snack' -> Snack",
+      11
+    ],
+    [
+      "cuisine: 'Italian' -> Continental",
+      11
+    ],
+    [
+      "course: 'beverage' -> Beverage",
+      9
+    ],
+    [
+      "course: 'Smoothie' -> Beverage",
+      9
+    ],
+    [
+      "course: 'smoothie' -> Beverage",
+      8
+    ],
+    [
+      "cuisine: 'Middle Eastern' -> Mediterranean",
+      8
+    ],
+    [
+      "cuisine: 'Greek' -> Mediterranean",
+      7
+    ],
+    [
+      "course: 'Mocktail' -> Beverage",
+      6
+    ],
+    [
+      "cuisine: 'indian' -> Indian",
+      5
+    ],
+    [
+      "diet: 'Veg' -> Vegetarian",
+      5
+    ],
+    [
+      "course: 'dessert' -> Dessert",
+      5
+    ],
+    [
+      "course: 'Juice' -> Beverage",
+      5
+    ],
+    [
+      "course: 'breakfast' -> Breakfast",
+      4
+    ],
+    [
+      "course: 'side' -> Side",
+      3
+    ],
+    [
+      "diet: 'Non Veg' -> Non-vegetarian",
+      3
+    ],
+    [
+      "course: 'soup' -> Soup",
+      3
+    ],
+    [
+      "cuisine: 'Turkish' -> Mediterranean",
+      3
+    ],
+    [
+      "diet: 'VEG' -> Vegetarian",
+      2
+    ],
+    [
+      "diet: 'Non-Veg' -> Non-vegetarian",
+      2
+    ],
+    [
+      "course: 'mocktail' -> Beverage",
+      2
+    ],
+    [
+      "course: 'salad' -> Salad",
+      2
+    ],
+    [
+      "cuisine: 'Lebanese' -> Mediterranean",
+      2
+    ],
+    [
+      "diet: 'vegetarian' -> Vegetarian",
+      1
+    ],
+    [
+      "course: 'main course' -> Main",
+      1
+    ],
+    [
+      "diet: 'nonveg' -> Non-vegetarian",
+      1
+    ],
+    [
+      "course: 'Dessert drink' -> Beverage",
+      1
+    ],
+    [
+      "cuisine: 'French' -> Continental",
+      1
+    ]
+  ],
+  "diet_label_corrected": [
+    [
+      "Jeera Rice",
+      "Vegan",
+      "Vegetarian"
+    ],
+    [
+      "Besan Capsicum Sabzi",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Khaman Dhokla",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Bread Pakora",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Chia Lemonade",
+      "Vegan",
+      "Vegetarian"
+    ],
+    [
+      "Baked Beans on Toast",
+      "Vegan",
+      "Vegetarian"
+    ],
+    [
+      "Sweet Corn Soup",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Pineapple Fried Rice",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Makki ki Roti",
+      "Vegan",
+      "Vegetarian"
+    ],
+    [
+      "Sabudana Vada",
+      "Vegetarian",
+      "Vegan"
+    ],
+    [
+      "Tomato Shorba",
+      "Vegan",
+      "Vegetarian"
+    ],
+    [
+      "Herbed Flatbread",
+      "Vegan",
+      "Vegetarian"
+    ]
+  ],
+  "quick_weekday_dropped": [
+    [
+      "Rajma Masala",
+      60
+    ],
+    [
+      "Baingan Bharta",
+      45
+    ],
+    [
+      "Pav Bhaji",
+      45
+    ],
+    [
+      "Sambar",
+      45
+    ],
+    [
+      "Kadhi Pakora",
+      50
+    ],
+    [
+      "Home Style Chicken Curry",
+      50
+    ],
+    [
+      "Massaman Potato Curry",
+      45
+    ],
+    [
+      "Falafel Wrap",
+      60
+    ],
+    [
+      "Mujadara",
+      50
+    ],
+    [
+      "Bisi Bele Bath",
+      50
+    ],
+    [
+      "Dal Dhokli",
+      50
+    ],
+    [
+      "Lauki Kofta",
+      50
+    ],
+    [
+      "Chicken Do Pyaza",
+      50
+    ],
+    [
+      "Mutton Keema",
+      50
+    ],
+    [
+      "Methi Chicken",
+      45
+    ],
+    [
+      "French Onion Soup",
+      60
+    ],
+    [
+      "Chicken Wonton Soup",
+      45
+    ],
+    [
+      "Lentil Shepherd's Pie",
+      60
+    ],
+    [
+      "Chicken Bolognese",
+      45
+    ],
+    [
+      "Three Bean Vegan Chilli",
+      45
+    ],
+    [
+      "Chicken Chilli con Carne",
+      45
+    ],
+    [
+      "Mexican Stuffed Peppers",
+      50
+    ],
+    [
+      "Greek Lemon Chicken and Rice",
+      50
+    ]
+  ],
+  "ingredient_lines": 4701,
+  "match_kinds": {
+    "exact": 2918,
+    "descriptor": 115,
+    "synonym": 1523,
+    "compound": 145
+  },
+  "fuzzy_matches": [],
+  "unknown_ingredients": []
+}
