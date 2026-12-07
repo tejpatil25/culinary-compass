@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 150" role="img" aria-label="chef hat">
+<path d="M44 92 C22 90 14 64 30 50 C30 30 52 20 66 30 C72 14 98 12 106 28 C122 18 144 30 138 52 C152 64 144 92 120 94 Z" fill="#FFF8F1" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M44 90 L48 132 C76 138 100 138 120 132 L120 92" fill="#FFF8F1" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M47 112 C72 118 98 118 120 112" stroke="#51271D" stroke-width="2.5" fill="none"/>
+<path d="M66 96 L67 112 M84 98 L84 114 M102 97 L101 113" stroke="#C9A99A" stroke-width="2" stroke-linecap="round"/>
+<path d="M60 48 q8 -8 18 -4 M98 40 q10 -4 16 4" stroke="#E7D2C6" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+</svg>

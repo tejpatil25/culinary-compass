@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 210" role="img" aria-label="olive sprig">
+<path d="M30 200 C60 150 86 106 140 20" stroke="#6B4A2E" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+<path d="M58 150 C34 146 20 128 18 112 C38 114 56 128 58 150 Z" fill="#788A3C" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M66 140 C88 140 104 126 108 108 C88 108 70 120 66 140 Z" fill="#94A84E" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M84 110 C62 100 54 80 56 64 C74 72 86 90 84 110 Z" fill="#788A3C" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M98 92 C118 94 136 82 142 64 C122 62 104 72 98 92 Z" fill="#94A84E" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M116 62 C100 48 100 28 106 14 C120 26 124 46 116 62 Z" fill="#788A3C" stroke="#51271D" stroke-width="2.5" stroke-linejoin="round"/>
+<ellipse cx="44" cy="176" rx="9" ry="12" transform="rotate(-20 44 176)" fill="#4E5A26" stroke="#51271D" stroke-width="2.5"/>
+<ellipse cx="96" cy="124" rx="8" ry="11" transform="rotate(25 96 124)" fill="#5E3B4E" stroke="#51271D" stroke-width="2.5"/>
+<path d="M41 170 q3 -3 6 -1 M93 118 q3 -3 6 -1" stroke="#C9D39A" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>

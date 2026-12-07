@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 240" role="img" aria-label="spoon spatula">
+<g transform="rotate(-18 85 120)">
+<ellipse cx="60" cy="48" rx="24" ry="34" fill="#E3B07A" stroke="#51271D" stroke-width="3"/>
+<ellipse cx="60" cy="48" rx="14" ry="22" fill="#D29A5E"/>
+<path d="M56 82 L54 226 C54 232 66 232 66 226 L64 82 Z" fill="#E3B07A" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+</g>
+<g transform="rotate(16 110 120)">
+<path d="M90 10 L134 10 C138 10 140 14 140 18 L138 74 C138 82 132 88 124 90 L104 90 C96 88 90 82 90 74 Z" fill="#C98B4E" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M104 24 L104 70 M115 22 L115 72 M126 24 L126 70" stroke="#51271D" stroke-width="3" stroke-linecap="round"/>
+<path d="M110 90 L108 228 C108 234 120 234 120 228 L118 90 Z" fill="#C98B4E" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 180" role="img" aria-label="spice shaker">
+<path d="M28 58 C26 90 24 128 28 160 C30 170 90 170 92 160 C96 128 94 90 92 58 Z" fill="#FCEBDD" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M30 118 C50 112 72 124 92 116 L92 158 C88 168 32 168 28 158 Z" fill="#CB2127" opacity="0.85"/>
+<path d="M36 72 C36 96 34 120 36 146" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.8"/>
+<path d="M24 34 C24 24 96 24 96 34 L96 58 C96 62 24 62 24 58 Z" fill="#CB2127" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M30 28 C40 16 80 16 90 28" fill="#B71D22" stroke="#51271D" stroke-width="3"/>
+<circle cx="46" cy="24" r="2.4" fill="#51271D"/><circle cx="60" cy="21" r="2.4" fill="#51271D"/><circle cx="74" cy="24" r="2.4" fill="#51271D"/>
+<circle cx="48" cy="136" r="2" fill="#F8A41C"/><circle cx="66" cy="144" r="2" fill="#F8A41C"/><circle cx="78" cy="132" r="2" fill="#F8A41C"/><circle cx="56" cy="150" r="2" fill="#F8A41C"/>
+</svg>

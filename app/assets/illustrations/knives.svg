@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 230" role="img" aria-label="knives">
+<g transform="rotate(-28 105 115)">
+<path d="M40 20 L112 20 C116 20 118 24 118 28 L118 92 C118 96 114 98 110 98 L48 98 C44 98 40 94 40 90 Z" fill="#C9C6C1" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="56" cy="36" r="7" fill="#F6EFEB" stroke="#51271D" stroke-width="2.5"/>
+<path d="M44 88 C70 90 96 90 114 88" stroke="#EDEBE8" stroke-width="4" fill="none"/>
+<path d="M98 98 L102 186 C102 194 86 196 84 186 L80 98 Z" fill="#CB2127" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="91" cy="122" r="2.8" fill="#F6EFEB"/><circle cx="92" cy="150" r="2.8" fill="#F6EFEB"/>
+</g>
+<g transform="rotate(26 120 120)">
+<path d="M130 6 C146 30 150 76 146 120 L124 120 C122 80 122 40 130 6 Z" fill="#DCDAD6" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<path d="M132 22 C138 50 140 84 138 112" stroke="#F2F1EF" stroke-width="3" fill="none" stroke-linecap="round"/>
+<path d="M124 120 L148 120 L146 200 C146 210 126 210 126 200 Z" fill="#CB2127" stroke="#51271D" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="136" cy="146" r="2.8" fill="#F6EFEB"/><circle cx="136" cy="176" r="2.8" fill="#F6EFEB"/>
+</g>
+</svg>
